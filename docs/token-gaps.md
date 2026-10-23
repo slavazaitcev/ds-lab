@@ -33,3 +33,7 @@
 | 2026-10-21 | Tooltip | Нет токена `line-height` 18px для description-текста тултипа | `--line-height-xs-body: 18px` в pending-tokens.css |
 | 2026-10-21 | Tooltip | Нет токена для max-width тултипа с description (348px из Figma) | `--tooltip-max-width: 348px` в pending-tokens.css |
 | 2026-10-21 | Input | Нет токена для hover-состояния рамки инпута. Когда появится в Figma, назвать `color.border.input.hover` | Пока `--color-border-bolder` |
+| 2026-10-23 | TabGroup / btn-group-box | Цвета btn-group-box в Figma (node 4701-198627) заданы общими нейтральными токенами с альфой, не ролями `btn-group-box-*` из спеки. Коробка: `color/bg/neutral/default` вместо `#ECEDEF`. Hover элемента: `color/bg/neutral/soft/hover` вместо `#DEE0E3`. Текст в hover: `color/text/default` (#1A1C1D) вместо `#46505D` по спеке. | Взяли Figma-токены; все семантические, без прямых цветов |
+| 2026-10-23 | TabGroup / btn-group-box | Горизонтальный padding элемента: в Figma 16px, в спеке 15px (size=m) | Взяли спеку (15px = `--btn-group-box-px-m`) |
+| 2026-10-23 | TabGroup / btn-group-box | Счётчик в default/selected: цвет текста в Figma `color/text/soft` (#54585E), по спеке `#141F2F`. В hover фон счётчика по Figma — белый (`surface/container/default`), по спеке `#FFFFFF` = то же. | Взяли Figma-токены |
+| 2026-10-23 | TabGroup / btn-group-box | Focus-ring в disabled в Figma имеет border-radius 4px вместо 8px (как у всех остальных состояний) — вероятная опечатка | Применяем 8px для всех состояний через унаследованный `--radius-m` |

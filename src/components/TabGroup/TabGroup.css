@@ -1,0 +1,41 @@
+/*
+ * TabGroup — оболочка ButtonGroup (specs/design-system/docs/components/button-group.md).
+ * variant=underline: tab-underline. variant=box: btn-group-box.
+ * Цвета: Figma-токены. Размеры: specs + pending-tokens.css.
+ */
+
+.ds-tab-group {
+  display: flex;
+  position: relative;
+}
+
+/* ===== underline ===== */
+
+.ds-tab-group--underline.ds-tab-group--horizontal {
+  flex-direction: row;
+  border-bottom: var(--tab-track-width) solid var(--color-border-default);
+}
+
+.ds-tab-group--underline.ds-tab-group--vertical {
+  flex-direction: column;
+  border-left: var(--tab-track-width) solid var(--color-border-default);
+}
+
+.ds-tab-group--underline.ds-tab-group--sm { gap: var(--tab-gap-sm); }
+.ds-tab-group--underline.ds-tab-group--m  { gap: var(--tab-gap-m); }
+.ds-tab-group--underline.ds-tab-group--lg { gap: var(--tab-gap-lg); }
+
+/* ===== box ===== */
+
+.ds-tab-group--box {
+  gap: 0;
+  padding: var(--btn-group-box-inset);
+  background: var(--color-bg-neutral-default);
+}
+
+.ds-tab-group--box.ds-tab-group--horizontal { flex-direction: row; }
+.ds-tab-group--box.ds-tab-group--vertical   { flex-direction: column; }
+
+.ds-tab-group--box.ds-tab-group--sm { border-radius: var(--btn-group-box-radius-sm); }
+.ds-tab-group--box.ds-tab-group--m  { border-radius: var(--radius-m); }
+.ds-tab-group--box.ds-tab-group--lg { border-radius: var(--radius-m); }

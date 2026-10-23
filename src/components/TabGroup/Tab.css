@@ -1,0 +1,222 @@
+/*
+ * Tab — элемент внутри TabGroup (variant=tab-underline).
+ * Цвета: Figma (color/text/soft, color/text/default, color/text/brand/default,
+ *         color/border/brand/bold, color/bg/neutral/bold/default).
+ * Размеры: specs (button-group.md, tab-underline) + pending-tokens.css.
+ * Фокус-кольцо: color/border/brand/softer — как в остальных компонентах системы.
+ */
+
+.ds-tab {
+  /* Локальные переменные */
+  --tab-fg: var(--color-text-soft);
+  --tab-icon-color: var(--color-icon-default);
+  --tab-counter-bg: var(--color-bg-neutral-bold-default);
+  --tab-counter-fg: var(--color-text-soft);
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  height: var(--tab-height-m); /* переопределяется размером группы через каскад */
+  padding: var(--tab-padding-y) 0;
+  border: 0;
+  background: transparent;
+  color: var(--tab-fg);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-m);
+  line-height: var(--line-height-m);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--letter-spacing-base);
+  white-space: nowrap;
+  cursor: pointer;
+  outline: none;
+  transition:
+    color var(--duration-fast),
+    background-color var(--duration-fast);
+}
+
+/* Размеры: наследуются из .ds-tab-group через CSS-переменные группы */
+.ds-tab-group--sm .ds-tab { height: var(--tab-height-sm); }
+.ds-tab-group--lg .ds-tab { height: var(--tab-height-lg); }
+
+/* Вертикальный вариант: отступы слева/справа вместо верха/низа */
+.ds-tab--vertical {
+  width: 100%;
+  padding: var(--tab-padding-x-v) 0;
+  justify-content: flex-start;
+}
+
+/* ---------- Состояния ---------- */
+
+.ds-tab:hover:not(:disabled):not(.is-readonly):not(.is-loading),
+.ds-tab.is-hover {
+  --tab-fg: var(--color-text-default);
+  --tab-icon-color: var(--color-icon-default);
+  --tab-counter-fg: var(--color-text-default);
+}
+
+.ds-tab:active:not(:disabled):not(.is-readonly):not(.is-loading),
+.ds-tab.is-active {
+  --tab-fg: var(--color-text-default);
+  --tab-icon-color: var(--color-icon-default);
+  --tab-counter-fg: var(--color-text-default);
+}
+
+.ds-tab--selected {
+  --tab-fg: var(--color-text-brand-default);
+  --tab-icon-color: var(--color-icon-brand-bold-default);
+}
+
+/* Полоса выбранной вкладки (горизонтально: снизу) — только underline */
+.ds-tab-group--underline.ds-tab-group--horizontal .ds-tab--selected::after {
+  content: '';
+  position: absolute;
+  bottom: calc(-1 * var(--tab-track-width));
+  left: 0;
+  right: 0;
+  height: var(--tab-stripe-width);
+  background: var(--color-border-brand-bold);
+}
+
+/* Полоса выбранной вкладки (вертикально: слева) — только underline */
+.ds-tab-group--underline.ds-tab-group--vertical .ds-tab--selected::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(-1 * var(--tab-track-width));
+  width: var(--tab-stripe-width);
+  background: var(--color-border-brand-bold);
+}
+
+/* Фокус: кольцо снаружи, только от клавиатуры */
+.ds-tab:focus-visible,
+.ds-tab.is-focus {
+  outline: none;
+  border-radius: var(--radius-s);
+  box-shadow: 0 0 0 var(--focus-ring-width) var(--color-border-brand-softer);
+}
+
+/* Disabled */
+.ds-tab:disabled {
+  opacity: var(--opacity-disabled);
+  cursor: not-allowed;
+}
+
+/* Readonly: вид обычный, без реакции на hover */
+.ds-tab.is-readonly {
+  cursor: default;
+  pointer-events: none;
+}
+
+/* Загрузка */
+.ds-tab.is-loading {
+  cursor: progress;
+}
+
+.ds-tab.is-loading .ds-tab__label,
+.ds-tab.is-loading .ds-tab__icon,
+.ds-tab.is-loading .ds-tab__counter {
+  visibility: hidden;
+}
+
+/* ---------- Части ---------- */
+
+.ds-tab__icon {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  --ds-icon-color: var(--tab-icon-color);
+}
+
+.ds-tab__label {
+  flex-shrink: 0;
+}
+
+.ds-tab__counter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--tab-counter-size);
+  height: var(--tab-counter-size);
+  padding: 0 var(--space-1);
+  border-radius: var(--radius-counter);
+  background: var(--tab-counter-bg);
+  color: var(--tab-counter-fg);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-xs);
+  line-height: var(--line-height-xs);
+  font-weight: var(--font-weight-regular);
+}
+
+.ds-tab__spinner {
+  position: absolute;
+  width: var(--tab-spinner-size);
+  height: var(--tab-spinner-size);
+  border: var(--border-width-s) solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: ds-tab-spin var(--duration-spin) linear infinite;
+}
+
+@keyframes ds-tab-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ===== btn-group-box context ===== */
+
+.ds-tab-group--box .ds-tab {
+  --tab-fg: var(--color-text-soft);
+  --tab-counter-bg: var(--color-bg-neutral-bold-default);
+  --tab-counter-fg: var(--color-text-soft);
+
+  height: var(--btn-group-box-height-m);
+  padding: var(--btn-group-box-py-sm) var(--btn-group-box-px-m);
+  border-radius: var(--radius-m);
+  background: var(--color-bg-neutral-soft-default);
+  transition:
+    color var(--duration-fast) ease-in-out,
+    background-color var(--duration-fast) ease-in-out;
+}
+
+.ds-tab-group--box.ds-tab-group--sm .ds-tab {
+  height: var(--btn-group-box-height-sm);
+  padding: var(--btn-group-box-py-sm) var(--btn-group-box-px-sm);
+  border-radius: var(--btn-group-box-radius-sm);
+}
+
+.ds-tab-group--box.ds-tab-group--lg .ds-tab {
+  height: var(--btn-group-box-height-lg);
+  padding: var(--btn-group-box-py-lg) var(--btn-group-box-px-m);
+}
+
+.ds-tab-group--box .ds-tab:hover:not(:disabled):not(.is-readonly):not(.is-loading),
+.ds-tab-group--box .ds-tab.is-hover {
+  --tab-fg: var(--color-text-default);
+  --tab-counter-bg: var(--color-bg-surface-container-default);
+  --tab-counter-fg: var(--color-text-default);
+  background: var(--color-bg-neutral-soft-hover);
+}
+
+.ds-tab-group--box .ds-tab:active:not(:disabled):not(.is-readonly):not(.is-loading),
+.ds-tab-group--box .ds-tab.is-active {
+  --tab-fg: var(--color-text-default);
+  background: var(--color-bg-neutral-soft-active);
+}
+
+.ds-tab-group--box .ds-tab--selected {
+  --tab-fg: var(--color-text-default);
+  --tab-counter-bg: var(--color-bg-neutral-bold-default);
+  --tab-counter-fg: var(--color-text-default);
+  background: var(--color-bg-surface-container-default);
+}
+
+.ds-tab-group--box.ds-tab-group--sm .ds-tab__spinner {
+  width: var(--btn-group-box-spinner-sm);
+  height: var(--btn-group-box-spinner-sm);
+}
+
+.ds-tab-group--box.ds-tab-group--lg .ds-tab__spinner {
+  width: var(--btn-group-box-spinner-lg);
+  height: var(--btn-group-box-spinner-lg);
+}

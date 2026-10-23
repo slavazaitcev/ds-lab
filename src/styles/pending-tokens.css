@@ -64,6 +64,33 @@
   --duration-fast: 120ms; /* предположение */
   --duration-spin: 700ms; /* предположение */
 
+  /* TabGroup / tab-underline. Размеры из specs/design-system/docs/components/button-group.md */
+  --tab-height-sm: 34px;
+  --tab-height-m: 38px;
+  --tab-height-lg: 38px;
+  --tab-gap-sm: 16px;
+  --tab-gap-m: 20px;
+  --tab-gap-lg: 24px;
+  --tab-padding-y: 8px;     /* Figma: вертикальный отступ (горизонтальный режим) */
+  --tab-padding-x-v: 12px;  /* Figma: горизонтальный отступ (вертикальный режим) */
+  --tab-stripe-width: 2px;  /* толщина полосы выбранной вкладки */
+  --tab-track-width: 1px;   /* толщина линии-дорожки */
+  --tab-counter-size: 20px; /* TODO(token): размер чипа счётчика из Figma, node 4692:197659 */
+  --tab-spinner-size: 20px; /* индикатор загрузки, size=m */
+
+  /* TabGroup / btn-group-box. Размеры из specs (button-group.md, btn-group-box) */
+  --btn-group-box-inset: 2px;      /* внутренний отступ коробки, все размеры */
+  --btn-group-box-radius-sm: 6px;  /* радиус коробки и элемента, size=sm */
+  --btn-group-box-height-sm: 32px;
+  --btn-group-box-height-m: 36px;  /* = --control-height-m */
+  --btn-group-box-height-lg: 40px;
+  --btn-group-box-px-sm: 11px;     /* горизонтальный padding элемента sm */
+  --btn-group-box-px-m: 15px;      /* горизонтальный padding элемента m и lg */
+  --btn-group-box-py-sm: 7px;      /* вертикальный padding sm и m */
+  --btn-group-box-py-lg: 9px;      /* вертикальный padding lg */
+  --btn-group-box-spinner-sm: 18px;
+  --btn-group-box-spinner-lg: 22px;
+
   /* TextArea */
   --textarea-min-height-m: 76px; /* Figma: node-id=4458:78319, минимальная высота поля medium */
 
