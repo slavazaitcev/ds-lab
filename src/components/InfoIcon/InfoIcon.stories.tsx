@@ -77,7 +77,7 @@ export const WithTooltip: Story = {
 
 export const DarkTheme: Story = {
   render: (args) => (
-    <div data-theme="dark" style={{ background: 'var(--color-bg-default)', padding: '16px', borderRadius: '8px', display: 'flex', gap: '24px', alignItems: 'center' }}>
+    <div data-theme="dark" style={{ background: 'var(--color-bg-surface-canvas)', padding: '16px', borderRadius: '8px', display: 'flex', gap: '24px', alignItems: 'center' }}>
       <InfoIcon {...args} />
       <InfoIcon {...args} storyState="hover" />
       <InfoIcon {...args} storyState="focus" />

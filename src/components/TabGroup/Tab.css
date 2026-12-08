@@ -1,7 +1,7 @@
 /*
  * Tab — элемент внутри TabGroup (variant=tab-underline).
  * Цвета: Figma (color/text/soft, color/text/default, color/text/brand/default,
- *         color/border/brand/bold, color/bg/neutral/bold/default).
+ *         color/bg/neutral/bold/default). В selected иконка и линия используют text.brand.default.
  * Размеры: specs (button-group.md, tab-underline) + pending-tokens.css.
  * Фокус-кольцо: color/border/brand/softer — как в остальных компонентах системы.
  */
@@ -48,15 +48,15 @@
 
 /* ---------- Состояния ---------- */
 
-.ds-tab:hover:not(:disabled):not(.is-readonly):not(.is-loading),
-.ds-tab.is-hover {
+.ds-tab:hover:not(:disabled):not(.is-readonly):not(.is-loading):not(.ds-tab--selected),
+.ds-tab.is-hover:not(.ds-tab--selected) {
   --tab-fg: var(--color-text-default);
   --tab-icon-color: var(--color-icon-default);
   --tab-counter-fg: var(--color-text-default);
 }
 
-.ds-tab:active:not(:disabled):not(.is-readonly):not(.is-loading),
-.ds-tab.is-active {
+.ds-tab:active:not(:disabled):not(.is-readonly):not(.is-loading):not(.ds-tab--selected),
+.ds-tab.is-active:not(.ds-tab--selected) {
   --tab-fg: var(--color-text-default);
   --tab-icon-color: var(--color-icon-default);
   --tab-counter-fg: var(--color-text-default);
@@ -64,7 +64,9 @@
 
 .ds-tab--selected {
   --tab-fg: var(--color-text-brand-default);
-  --tab-icon-color: var(--color-icon-brand-bold-default);
+  --tab-icon-color: var(--color-text-brand-default);
+  --tab-counter-bg: var(--color-text-brand-default);
+  --tab-counter-fg: var(--color-text-inverse);
 }
 
 /* Полоса выбранной вкладки (горизонтально: снизу) — только underline */
@@ -75,7 +77,7 @@
   left: 0;
   right: 0;
   height: var(--tab-stripe-width);
-  background: var(--color-border-brand-bold);
+  background: var(--color-text-brand-default);
 }
 
 /* Полоса выбранной вкладки (вертикально: слева) — только underline */
@@ -86,7 +88,7 @@
   bottom: 0;
   left: calc(-1 * var(--tab-track-width));
   width: var(--tab-stripe-width);
-  background: var(--color-border-brand-bold);
+  background: var(--color-text-brand-default);
 }
 
 /* Фокус: кольцо снаружи, только от клавиатуры */
@@ -190,16 +192,16 @@
   padding: var(--btn-group-box-py-lg) var(--btn-group-box-px-m);
 }
 
-.ds-tab-group--box .ds-tab:hover:not(:disabled):not(.is-readonly):not(.is-loading),
-.ds-tab-group--box .ds-tab.is-hover {
+.ds-tab-group--box .ds-tab:hover:not(:disabled):not(.is-readonly):not(.is-loading):not(.ds-tab--selected),
+.ds-tab-group--box .ds-tab.is-hover:not(.ds-tab--selected) {
   --tab-fg: var(--color-text-default);
   --tab-counter-bg: var(--color-bg-surface-container-default);
   --tab-counter-fg: var(--color-text-default);
   background: var(--color-bg-neutral-soft-hover);
 }
 
-.ds-tab-group--box .ds-tab:active:not(:disabled):not(.is-readonly):not(.is-loading),
-.ds-tab-group--box .ds-tab.is-active {
+.ds-tab-group--box .ds-tab:active:not(:disabled):not(.is-readonly):not(.is-loading):not(.ds-tab--selected),
+.ds-tab-group--box .ds-tab.is-active:not(.ds-tab--selected) {
   --tab-fg: var(--color-text-default);
   background: var(--color-bg-neutral-soft-active);
 }

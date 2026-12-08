@@ -60,7 +60,7 @@ export const LabelOptions: Story = {
 
 export const DarkTheme: Story = {
   render: (args) => (
-    <div data-theme="dark" style={{ background: 'var(--color-bg-default)', padding: '24px', borderRadius: '8px' }}>
+    <div data-theme="dark" style={{ background: 'var(--color-bg-surface-canvas)', padding: '24px', borderRadius: '8px' }}>
       <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', maxWidth: '360px' }}>
         <TextArea {...args} label="Default" placeholder="Placeholder" />
         <TextArea {...args} label="Заполненное" defaultValue="Введённый текст" />

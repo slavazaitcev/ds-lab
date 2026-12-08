@@ -35,7 +35,7 @@ React 19 + TypeScript + Vite, Storybook 10, обычный CSS (без Tailwind 
 - Только Tabler (`@tabler/icons-react`, версия зафиксирована в package.json) и только через `src/icons`. Напрямую из `@tabler/icons-react` в компонентах и экранах не импортировать.
 - `src/icons/index.ts` реэкспортирует только иконки, которые стоят в Figma-компонентах. Новая иконка попадает туда, когда появилась в Figma.
 - Рисуем через обёртку `Icon` (`src/icons/Icon.tsx`): `icon`, `size` (s/m/l), `color`.
-- Цвет иконки только токеном `color.icon.*` и задаётся явно. От цвета текста не наследуется, `currentColor` как источник цвета не используем. Внутри компонента цвет по состояниям ставим через `--ds-icon-color` (токеном) и `color="component"`.
+- Цвет иконки только токеном `color.icon.*` и задаётся явно; подтверждённое исключение: выбранный `Tab` использует `color.text.brand.default` по Figma. От цвета текста не наследуется, `currentColor` как источник цвета не используем. Внутри компонента цвет по состояниям ставим через `--ds-icon-color` (токеном) и `color="component"`.
 - Размеры только через `--icon-size-*`. Толщина линии только по `src/icons/spec.ts` (там же формула пересчёта stroke).
 - Для экранов и компонентов можно использовать только иконки из `src/icons/index.ts`.
 - `StoryIcon` и страница Icons / All Tabler icons (`src/stories/tabler`) — только для экспериментов в Storybook. В `src/components` и `src/screens` их не импортировать (исключение: stories). Утверждённую иконку добавляем в `src/icons/index.ts`.

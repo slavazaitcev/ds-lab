@@ -1,5 +1,5 @@
 /*
- * Icon. Размер из --icon-size-*, цвет из --ds-icon-color (токен color.icon.*).
+ * Icon. Размер из --icon-size-*, цвет из --ds-icon-color (обычно color.icon.*).
  * Если цвет не задан, линия не рисуется: от цвета текста иконка не наследует.
  */
 .ds-icon {

@@ -105,7 +105,7 @@ export const WithLabelTooltip: Story = {
 
 export const DarkTheme: Story = {
   render: (args) => (
-    <div data-theme="dark" style={{ background: 'var(--color-bg-default)', padding: '24px', borderRadius: '8px' }}>
+    <div data-theme="dark" style={{ background: 'var(--color-bg-surface-canvas)', padding: '24px', borderRadius: '8px' }}>
       <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', maxWidth: '320px' }}>
         <Input {...args} label="Default" placeholder="Default" />
         <Input {...args} label="Заполненное" defaultValue="Введённое значение" />

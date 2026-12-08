@@ -64,7 +64,7 @@ export const WithTooltip: Story = {
 
 export const DarkTheme: Story = {
   render: (args) => (
-    <div data-theme="dark" style={{ background: 'var(--color-bg-default)', padding: '16px', borderRadius: '8px' }}>
+    <div data-theme="dark" style={{ background: 'var(--color-bg-surface-canvas)', padding: '16px', borderRadius: '8px' }}>
       <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', alignItems: 'flex-start' }}>
         <FormLabel {...args} label="Необязательное" required={false} infoIcon={false} />
         <FormLabel {...args} label="Обязательное" required={true} infoIcon={false} />

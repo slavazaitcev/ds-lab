@@ -16,9 +16,6 @@ export type IconColor =
   | 'brand-default'
   | 'brand-hover'
   | 'brand-active'
-  | 'brand-bold-default'
-  | 'brand-bold-hover'
-  | 'brand-bold-active'
   | 'danger-default'
   | 'danger-hover'
   | 'danger-active'
@@ -44,7 +41,7 @@ export interface IconProps {
   /**
    * Токен color.icon.*. Цвет задаётся явно и не наследуется от текста.
    * 'component' — только внутри компонентов ДС: цвет ставит CSS компонента через
-   * --ds-icon-color (тоже токеном color.icon.*), например по состояниям hover/active.
+   * --ds-icon-color (обычно color.icon.*; Tab selected — color.text.brand.default из Figma).
    */
   color: IconColor | 'component';
   /** Подпись для скринридера. Без неё иконка декоративная и скрыта от него. */

@@ -12,727 +12,917 @@ export const semanticColorTokens: TokenInfo[] = [
   {
     "name": "color.bg.transparent",
     "cssVar": "--color-bg-transparent",
-    "description": "Канвас приложения (главный фон страницы)"
+    "description": "Прозрачный фон для любого элемента"
   },
   {
     "name": "color.bg.constant-white",
     "cssVar": "--color-bg-constant-white",
-    "description": "Канвас приложения (главный фон страницы)"
+    "description": "Всегда белый фон, не меняется при смене темы"
+  },
+  {
+    "name": "color.bg.constant-black",
+    "cssVar": "--color-bg-constant-black",
+    "description": "Всегда тёмный фон, не меняется при смене темы"
   },
   {
     "name": "color.bg.surface.canvas",
     "cssVar": "--color-bg-surface-canvas",
-    "description": "Канвас приложения (главный фон страницы)"
+    "description": "Основной фон интерфейса"
   },
   {
     "name": "color.bg.surface.overlay",
     "cssVar": "--color-bg-surface-overlay",
-    "description": "Канвас приложения (главный фон страницы)"
+    "description": "Фон поверхностей, расположенных поверх интерфейса"
   },
   {
     "name": "color.bg.surface.sunken",
     "cssVar": "--color-bg-surface-sunken",
-    "description": "Всплывающие слои (попап, дропдаун, выпадашка)"
+    "description": "Вспомогательный фон для группировки содержимого. Чаще используется внутри container"
   },
   {
     "name": "color.bg.surface.container.default",
     "cssVar": "--color-bg-surface-container-default",
-    "description": "Любой самостоятельный белый модуль (таблица, форма-карточка, боковая панель свойств)"
+    "description": "Основной фон контейнеров, которые группируют содержимое"
   },
   {
     "name": "color.bg.surface.container.hover",
     "cssVar": "--color-bg-surface-container-hover",
-    "description": "Любой самостоятельный белый модуль (таблица, форма-карточка, боковая панель свойств)"
+    "description": "Hover для bg/surface/container/default"
   },
   {
     "name": "color.bg.surface.container.active",
     "cssVar": "--color-bg-surface-container-active",
-    "description": "Любой самостоятельный белый модуль (таблица, форма-карточка, боковая панель свойств)"
+    "description": "Active для bg/surface/container/default"
   },
   {
     "name": "color.bg.input.default",
     "cssVar": "--color-bg-input-default",
-    "description": "Канвас приложения (главный фон страницы)"
+    "description": "Фон полей ввода (input, select, textarea)"
   },
   {
     "name": "color.bg.input.alternative",
     "cssVar": "--color-bg-input-alternative",
-    "description": "Любой самостоятельный белый модуль (таблица, форма-карточка, боковая панель свойств)"
+    "description": "Альтернативный фон полей ввода (input, select, textarea)"
   },
   {
     "name": "color.bg.brand.default",
-    "cssVar": "--color-bg-brand-default"
+    "cssVar": "--color-bg-brand-default",
+    "description": "Основной акцентный фон"
   },
   {
     "name": "color.bg.brand.hover",
-    "cssVar": "--color-bg-brand-hover"
+    "cssVar": "--color-bg-brand-hover",
+    "description": "Hover для bg/brand/default"
   },
   {
     "name": "color.bg.brand.active",
-    "cssVar": "--color-bg-brand-active"
+    "cssVar": "--color-bg-brand-active",
+    "description": "Active для bg/brand/default"
   },
   {
     "name": "color.bg.brand.softer.default",
-    "cssVar": "--color-bg-brand-softer-default"
+    "cssVar": "--color-bg-brand-softer-default",
+    "description": "Приглушённый акцентный фон для интерактивных элементов"
   },
   {
     "name": "color.bg.brand.softer.hover",
-    "cssVar": "--color-bg-brand-softer-hover"
+    "cssVar": "--color-bg-brand-softer-hover",
+    "description": "Hover для bg/brand/softer/default"
   },
   {
     "name": "color.bg.brand.softer.active",
-    "cssVar": "--color-bg-brand-softer-active"
+    "cssVar": "--color-bg-brand-softer-active",
+    "description": "Active для bg/brand/softer/default"
   },
   {
     "name": "color.bg.brand.soft.default",
-    "cssVar": "--color-bg-brand-soft-default"
+    "cssVar": "--color-bg-brand-soft-default",
+    "description": "Мягкий акцентный фон для подсветки информации"
   },
   {
     "name": "color.bg.brand.soft.hover",
-    "cssVar": "--color-bg-brand-soft-hover"
+    "cssVar": "--color-bg-brand-soft-hover",
+    "description": "Hover для bg/brand/soft/default"
   },
   {
     "name": "color.bg.brand.soft.active",
-    "cssVar": "--color-bg-brand-soft-active"
+    "cssVar": "--color-bg-brand-soft-active",
+    "description": "Active для bg/brand/soft/default"
   },
   {
     "name": "color.bg.brand.bold.default",
-    "cssVar": "--color-bg-brand-bold-default"
+    "cssVar": "--color-bg-brand-bold-default",
+    "description": "Контрастный акцентный фон"
   },
   {
     "name": "color.bg.brand.bold.hover",
-    "cssVar": "--color-bg-brand-bold-hover"
+    "cssVar": "--color-bg-brand-bold-hover",
+    "description": "Hover для bg/brand/bold/default"
   },
   {
     "name": "color.bg.brand.bold.active",
-    "cssVar": "--color-bg-brand-bold-active"
+    "cssVar": "--color-bg-brand-bold-active",
+    "description": "Active для bg/brand/bold/default"
   },
   {
     "name": "color.bg.neutral.default",
-    "cssVar": "--color-bg-neutral-default"
+    "cssVar": "--color-bg-neutral-default",
+    "description": "Основной нейтральный фон. Подходит для интерактивных элементов и как самостоятельный фон"
   },
   {
     "name": "color.bg.neutral.hover",
-    "cssVar": "--color-bg-neutral-hover"
+    "cssVar": "--color-bg-neutral-hover",
+    "description": "Hover для bg/neutral/default"
   },
   {
     "name": "color.bg.neutral.active",
-    "cssVar": "--color-bg-neutral-active"
+    "cssVar": "--color-bg-neutral-active",
+    "description": "Active для bg/neutral/default"
   },
   {
     "name": "color.bg.neutral.soft.default",
-    "cssVar": "--color-bg-neutral-soft-default"
+    "cssVar": "--color-bg-neutral-soft-default",
+    "description": "Изначально прозрачный фон, подсвечивается при hover и active"
   },
   {
     "name": "color.bg.neutral.soft.hover",
-    "cssVar": "--color-bg-neutral-soft-hover"
+    "cssVar": "--color-bg-neutral-soft-hover",
+    "description": "Hover для bg/neutral/soft/default"
   },
   {
     "name": "color.bg.neutral.soft.active",
-    "cssVar": "--color-bg-neutral-soft-active"
+    "cssVar": "--color-bg-neutral-soft-active",
+    "description": "Active для bg/neutral/soft/default"
   },
   {
     "name": "color.bg.neutral.bold.default",
-    "cssVar": "--color-bg-neutral-bold-default"
+    "cssVar": "--color-bg-neutral-bold-default",
+    "description": "Нейтральный фон контрастнее default. Для элементов поверх bg/neutral/default"
   },
   {
     "name": "color.bg.neutral.bold.hover",
-    "cssVar": "--color-bg-neutral-bold-hover"
+    "cssVar": "--color-bg-neutral-bold-hover",
+    "description": "Hover для bg/neutral/bold/default"
   },
   {
     "name": "color.bg.neutral.bold.active",
-    "cssVar": "--color-bg-neutral-bold-active"
+    "cssVar": "--color-bg-neutral-bold-active",
+    "description": "Active для bg/neutral/bold/default"
   },
   {
     "name": "color.bg.neutral.bolder.default",
-    "cssVar": "--color-bg-neutral-bolder-default"
+    "cssVar": "--color-bg-neutral-bolder-default",
+    "description": "Нейтральный фон контрастнее bold"
   },
   {
     "name": "color.bg.neutral.bolder.hover",
-    "cssVar": "--color-bg-neutral-bolder-hover"
+    "cssVar": "--color-bg-neutral-bolder-hover",
+    "description": "Hover для bg/neutral/bolder/default"
   },
   {
     "name": "color.bg.neutral.bolder.active",
-    "cssVar": "--color-bg-neutral-bolder-active"
+    "cssVar": "--color-bg-neutral-bolder-active",
+    "description": "Active для bg/neutral/bolder/default"
   },
   {
     "name": "color.bg.neutral.boldest.default",
-    "cssVar": "--color-bg-neutral-boldest-default"
+    "cssVar": "--color-bg-neutral-boldest-default",
+    "description": "Самый контрастный нейтральный фон"
   },
   {
     "name": "color.bg.neutral.boldest.hover",
-    "cssVar": "--color-bg-neutral-boldest-hover"
+    "cssVar": "--color-bg-neutral-boldest-hover",
+    "description": "Hover для bg/neutral/boldest/default"
   },
   {
     "name": "color.bg.neutral.boldest.active",
-    "cssVar": "--color-bg-neutral-boldest-active"
+    "cssVar": "--color-bg-neutral-boldest-active",
+    "description": "Active для bg/neutral/boldest/default"
   },
   {
     "name": "color.bg.danger.default",
-    "cssVar": "--color-bg-danger-default"
+    "cssVar": "--color-bg-danger-default",
+    "description": "Светлый фон состояния danger/error"
   },
   {
     "name": "color.bg.danger.hover",
-    "cssVar": "--color-bg-danger-hover"
+    "cssVar": "--color-bg-danger-hover",
+    "description": "Hover для bg/danger/default"
   },
   {
     "name": "color.bg.danger.active",
-    "cssVar": "--color-bg-danger-active"
+    "cssVar": "--color-bg-danger-active",
+    "description": "Active для bg/danger/default"
   },
   {
     "name": "color.bg.danger.bold.default",
-    "cssVar": "--color-bg-danger-bold-default"
+    "cssVar": "--color-bg-danger-bold-default",
+    "description": "Контрастный фон состояния danger/error"
   },
   {
     "name": "color.bg.danger.bold.hover",
-    "cssVar": "--color-bg-danger-bold-hover"
+    "cssVar": "--color-bg-danger-bold-hover",
+    "description": "Hover для bg/danger/bold/default"
   },
   {
     "name": "color.bg.danger.bold.active",
-    "cssVar": "--color-bg-danger-bold-active"
+    "cssVar": "--color-bg-danger-bold-active",
+    "description": "Active для bg/danger/bold/default"
   },
   {
     "name": "color.bg.warning.default",
-    "cssVar": "--color-bg-warning-default"
+    "cssVar": "--color-bg-warning-default",
+    "description": "Светлый фон состояния warning"
   },
   {
     "name": "color.bg.warning.hover",
-    "cssVar": "--color-bg-warning-hover"
+    "cssVar": "--color-bg-warning-hover",
+    "description": "Hover для bg/warning/default"
   },
   {
     "name": "color.bg.warning.active",
-    "cssVar": "--color-bg-warning-active"
+    "cssVar": "--color-bg-warning-active",
+    "description": "Active для bg/warning/default"
   },
   {
     "name": "color.bg.warning.bold.default",
-    "cssVar": "--color-bg-warning-bold-default"
+    "cssVar": "--color-bg-warning-bold-default",
+    "description": "Контрастный фон состояния warning"
   },
   {
     "name": "color.bg.warning.bold.hover",
-    "cssVar": "--color-bg-warning-bold-hover"
+    "cssVar": "--color-bg-warning-bold-hover",
+    "description": "Hover для bg/warning/bold/default"
   },
   {
     "name": "color.bg.warning.bold.active",
-    "cssVar": "--color-bg-warning-bold-active"
+    "cssVar": "--color-bg-warning-bold-active",
+    "description": "Active для bg/warning/bold/default"
   },
   {
     "name": "color.bg.success.default",
-    "cssVar": "--color-bg-success-default"
+    "cssVar": "--color-bg-success-default",
+    "description": "Светлый фон состояния success"
   },
   {
     "name": "color.bg.success.hover",
-    "cssVar": "--color-bg-success-hover"
+    "cssVar": "--color-bg-success-hover",
+    "description": "Hover для bg/success/default"
   },
   {
     "name": "color.bg.success.active",
-    "cssVar": "--color-bg-success-active"
+    "cssVar": "--color-bg-success-active",
+    "description": "Active для bg/success/default"
   },
   {
     "name": "color.bg.success.bold.default",
-    "cssVar": "--color-bg-success-bold-default"
+    "cssVar": "--color-bg-success-bold-default",
+    "description": "Контрастный фон состояния success"
   },
   {
     "name": "color.bg.success.bold.hover",
-    "cssVar": "--color-bg-success-bold-hover"
+    "cssVar": "--color-bg-success-bold-hover",
+    "description": "Hover для bg/success/bold/default"
   },
   {
     "name": "color.bg.success.bold.active",
-    "cssVar": "--color-bg-success-bold-active"
+    "cssVar": "--color-bg-success-bold-active",
+    "description": "Active для bg/success/bold/default"
   },
   {
     "name": "color.bg.info.default",
     "cssVar": "--color-bg-info-default",
-    "description": "Канвас приложения (главный фон страницы)"
+    "description": "Светлый фон информационного состояния или процесса в стадии выполнения"
   },
   {
     "name": "color.bg.info.hover",
     "cssVar": "--color-bg-info-hover",
-    "description": "Канвас приложения (главный фон страницы)"
+    "description": "Hover для bg/info/default"
   },
   {
     "name": "color.bg.info.active",
     "cssVar": "--color-bg-info-active",
-    "description": "Канвас приложения (главный фон страницы)"
+    "description": "Active для bg/info/default"
   },
   {
     "name": "color.bg.accent.blue.default",
-    "cssVar": "--color-bg-accent-blue-default"
+    "cssVar": "--color-bg-accent-blue-default",
+    "description": "Светло-голубой фон без смысловой нагрузки. Пара: text/accent/blue"
   },
   {
     "name": "color.bg.accent.blue.hover",
-    "cssVar": "--color-bg-accent-blue-hover"
+    "cssVar": "--color-bg-accent-blue-hover",
+    "description": "Hover для bg/accent/blue/default"
   },
   {
     "name": "color.bg.accent.blue.active",
-    "cssVar": "--color-bg-accent-blue-active"
+    "cssVar": "--color-bg-accent-blue-active",
+    "description": "Active для bg/accent/blue/default"
   },
   {
     "name": "color.bg.accent.blue.bold.default",
-    "cssVar": "--color-bg-accent-blue-bold-default"
+    "cssVar": "--color-bg-accent-blue-bold-default",
+    "description": "Тёмно-синий фон без смысловой нагрузки. Пара: text/constant-white"
   },
   {
     "name": "color.bg.accent.blue.bold.hover",
-    "cssVar": "--color-bg-accent-blue-bold-hover"
+    "cssVar": "--color-bg-accent-blue-bold-hover",
+    "description": "Hover для bg/accent/blue/bold/default"
   },
   {
     "name": "color.bg.accent.blue.bold.active",
-    "cssVar": "--color-bg-accent-blue-bold-active"
+    "cssVar": "--color-bg-accent-blue-bold-active",
+    "description": "Active для bg/accent/blue/bold/default"
   },
   {
     "name": "color.bg.accent.red.default",
-    "cssVar": "--color-bg-accent-red-default"
+    "cssVar": "--color-bg-accent-red-default",
+    "description": "Светло-красный фон без смысловой нагрузки. Пара: text/accent/red"
   },
   {
     "name": "color.bg.accent.red.hover",
-    "cssVar": "--color-bg-accent-red-hover"
+    "cssVar": "--color-bg-accent-red-hover",
+    "description": "Hover для bg/accent/red/default"
   },
   {
     "name": "color.bg.accent.red.active",
-    "cssVar": "--color-bg-accent-red-active"
+    "cssVar": "--color-bg-accent-red-active",
+    "description": "Active для bg/accent/red/default"
   },
   {
     "name": "color.bg.accent.red.bold.default",
-    "cssVar": "--color-bg-accent-red-bold-default"
+    "cssVar": "--color-bg-accent-red-bold-default",
+    "description": "Тёмно-красный фон без смысловой нагрузки. Пара: text/constant-white"
   },
   {
     "name": "color.bg.accent.red.bold.hover",
-    "cssVar": "--color-bg-accent-red-bold-hover"
+    "cssVar": "--color-bg-accent-red-bold-hover",
+    "description": "Hover для bg/accent/red/bold/default"
   },
   {
     "name": "color.bg.accent.red.bold.active",
-    "cssVar": "--color-bg-accent-red-bold-active"
+    "cssVar": "--color-bg-accent-red-bold-active",
+    "description": "Active для bg/accent/red/bold/default"
   },
   {
     "name": "color.bg.accent.yellow.default",
-    "cssVar": "--color-bg-accent-yellow-default"
+    "cssVar": "--color-bg-accent-yellow-default",
+    "description": "Светло-жёлтый фон без смысловой нагрузки. Пара: text/accent/yellow"
   },
   {
     "name": "color.bg.accent.yellow.hover",
-    "cssVar": "--color-bg-accent-yellow-hover"
+    "cssVar": "--color-bg-accent-yellow-hover",
+    "description": "Hover для bg/accent/yellow/default"
   },
   {
     "name": "color.bg.accent.yellow.active",
-    "cssVar": "--color-bg-accent-yellow-active"
+    "cssVar": "--color-bg-accent-yellow-active",
+    "description": "Active для bg/accent/yellow/default"
   },
   {
     "name": "color.bg.accent.yellow.bold.default",
-    "cssVar": "--color-bg-accent-yellow-bold-default"
+    "cssVar": "--color-bg-accent-yellow-bold-default",
+    "description": "Тёмно-жёлтый фон без смысловой нагрузки. Пара: text/warning/constant/default"
   },
   {
     "name": "color.bg.accent.yellow.bold.hover",
-    "cssVar": "--color-bg-accent-yellow-bold-hover"
+    "cssVar": "--color-bg-accent-yellow-bold-hover",
+    "description": "Hover для bg/accent/yellow/bold/default"
   },
   {
     "name": "color.bg.accent.yellow.bold.active",
-    "cssVar": "--color-bg-accent-yellow-bold-active"
+    "cssVar": "--color-bg-accent-yellow-bold-active",
+    "description": "Active для bg/accent/yellow/bold/default"
   },
   {
     "name": "color.bg.accent.green.default",
-    "cssVar": "--color-bg-accent-green-default"
+    "cssVar": "--color-bg-accent-green-default",
+    "description": "Светло-зелёный фон без смысловой нагрузки. Пара: text/accent/green"
   },
   {
     "name": "color.bg.accent.green.hover",
-    "cssVar": "--color-bg-accent-green-hover"
+    "cssVar": "--color-bg-accent-green-hover",
+    "description": "Hover для bg/accent/green/default"
   },
   {
     "name": "color.bg.accent.green.active",
-    "cssVar": "--color-bg-accent-green-active"
+    "cssVar": "--color-bg-accent-green-active",
+    "description": "Active для bg/accent/green/default"
   },
   {
     "name": "color.bg.accent.green.bold.default",
-    "cssVar": "--color-bg-accent-green-bold-default"
+    "cssVar": "--color-bg-accent-green-bold-default",
+    "description": "Тёмно-зелёный фон без смысловой нагрузки. Пара: text/constant-white"
   },
   {
     "name": "color.bg.accent.green.bold.hover",
-    "cssVar": "--color-bg-accent-green-bold-hover"
+    "cssVar": "--color-bg-accent-green-bold-hover",
+    "description": "Hover для bg/accent/green/bold/default"
   },
   {
     "name": "color.bg.accent.green.bold.active",
-    "cssVar": "--color-bg-accent-green-bold-active"
+    "cssVar": "--color-bg-accent-green-bold-active",
+    "description": "Active для bg/accent/green/bold/default"
   },
   {
     "name": "color.bg.accent.purple.default",
-    "cssVar": "--color-bg-accent-purple-default"
+    "cssVar": "--color-bg-accent-purple-default",
+    "description": "Светло-фиолетовый фон без смысловой нагрузки. Пара: text/accent/purple"
   },
   {
     "name": "color.bg.accent.purple.hover",
-    "cssVar": "--color-bg-accent-purple-hover"
+    "cssVar": "--color-bg-accent-purple-hover",
+    "description": "Hover для bg/accent/purple/default"
   },
   {
     "name": "color.bg.accent.purple.active",
-    "cssVar": "--color-bg-accent-purple-active"
+    "cssVar": "--color-bg-accent-purple-active",
+    "description": "Active для bg/accent/purple/default"
   },
   {
     "name": "color.bg.accent.purple.bold.default",
-    "cssVar": "--color-bg-accent-purple-bold-default"
+    "cssVar": "--color-bg-accent-purple-bold-default",
+    "description": "Тёмно-фиолетовый фон без смысловой нагрузки. Пара: text/constant-white"
   },
   {
     "name": "color.bg.accent.purple.bold.hover",
-    "cssVar": "--color-bg-accent-purple-bold-hover"
+    "cssVar": "--color-bg-accent-purple-bold-hover",
+    "description": "Hover для bg/accent/purple/bold/default"
   },
   {
     "name": "color.bg.accent.purple.bold.active",
-    "cssVar": "--color-bg-accent-purple-bold-active"
+    "cssVar": "--color-bg-accent-purple-bold-active",
+    "description": "Active для bg/accent/purple/bold/default"
   },
   {
     "name": "color.border.soft",
-    "cssVar": "--color-border-soft"
+    "cssVar": "--color-border-soft",
+    "description": "Слабая обводка. Подходит для разделителей внутри небольших элементов"
   },
   {
     "name": "color.border.default",
-    "cssVar": "--color-border-default"
+    "cssVar": "--color-border-default",
+    "description": "Обводка элемента по умолчанию. Подходит для разделителей крупных блоков"
   },
   {
     "name": "color.border.bold",
-    "cssVar": "--color-border-bold"
+    "cssVar": "--color-border-bold",
+    "description": "Усиленная обводка, контрастнее default"
   },
   {
     "name": "color.border.bolder",
-    "cssVar": "--color-border-bolder"
+    "cssVar": "--color-border-bolder",
+    "description": "Самая контрастная нейтральная обводка"
   },
   {
     "name": "color.border.inverse",
-    "cssVar": "--color-border-inverse"
+    "cssVar": "--color-border-inverse",
+    "description": "Обводка на контрастных заливках. В тёмной теме инвертируется"
   },
   {
     "name": "color.border.constant-white",
-    "cssVar": "--color-border-constant-white"
+    "cssVar": "--color-border-constant-white",
+    "description": "Всегда белая обводка, не меняется при смене темы"
   },
   {
     "name": "color.border.transparent",
-    "cssVar": "--color-border-transparent"
+    "cssVar": "--color-border-transparent",
+    "description": "Прозрачная обводка для элементов, у которых обводка появляется в состояниях hover и active"
   },
   {
     "name": "color.border.input.default",
-    "cssVar": "--color-border-input-default"
+    "cssVar": "--color-border-input-default",
+    "description": "Обводка полей ввода (input, select, textarea)"
   },
   {
     "name": "color.border.input.alternative",
-    "cssVar": "--color-border-input-alternative"
+    "cssVar": "--color-border-input-alternative",
+    "description": "Альтернативная обводка полей ввода (input, select, textarea)"
   },
   {
     "name": "color.border.brand.softer",
-    "cssVar": "--color-border-brand-softer"
+    "cssVar": "--color-border-brand-softer",
+    "description": "Самая слабая обводка бренда. Дополняет bg/brand/soft и bg/brand/softer"
   },
   {
     "name": "color.border.brand.soft",
-    "cssVar": "--color-border-brand-soft"
+    "cssVar": "--color-border-brand-soft",
+    "description": "Приглушённая обводка бренда"
   },
   {
     "name": "color.border.brand.default",
-    "cssVar": "--color-border-brand-default"
-  },
-  {
-    "name": "color.border.brand.bold",
-    "cssVar": "--color-border-brand-bold"
+    "cssVar": "--color-border-brand-default",
+    "description": "Самая контрастная обводка бренда"
   },
   {
     "name": "color.border.danger.soft",
-    "cssVar": "--color-border-danger-soft"
+    "cssVar": "--color-border-danger-soft",
+    "description": "Светлая обводка состояния danger/error"
   },
   {
     "name": "color.border.danger.default",
-    "cssVar": "--color-border-danger-default"
+    "cssVar": "--color-border-danger-default",
+    "description": "Контрастная обводка состояния danger/error"
   },
   {
     "name": "color.border.warning.soft",
-    "cssVar": "--color-border-warning-soft"
+    "cssVar": "--color-border-warning-soft",
+    "description": "Светлая обводка состояния warning"
   },
   {
     "name": "color.border.warning.default",
-    "cssVar": "--color-border-warning-default"
+    "cssVar": "--color-border-warning-default",
+    "description": "Контрастная обводка состояния warning"
   },
   {
     "name": "color.border.success.soft",
-    "cssVar": "--color-border-success-soft"
+    "cssVar": "--color-border-success-soft",
+    "description": "Светлая обводка состояния success"
   },
   {
     "name": "color.border.success.default",
-    "cssVar": "--color-border-success-default"
+    "cssVar": "--color-border-success-default",
+    "description": "Контрастная обводка состояния success"
   },
   {
     "name": "color.border.info.soft",
-    "cssVar": "--color-border-info-soft"
+    "cssVar": "--color-border-info-soft",
+    "description": "Светлая обводка информационного состояния"
   },
   {
     "name": "color.border.info.default",
-    "cssVar": "--color-border-info-default"
+    "cssVar": "--color-border-info-default",
+    "description": "Контрастная обводка информационного состояния"
   },
   {
     "name": "color.border.accent.blue.soft",
-    "cssVar": "--color-border-accent-blue-soft"
+    "cssVar": "--color-border-accent-blue-soft",
+    "description": "Слабая обводка синего акцента без смысловой нагрузки"
   },
   {
     "name": "color.border.accent.blue.default",
-    "cssVar": "--color-border-accent-blue-default"
+    "cssVar": "--color-border-accent-blue-default",
+    "description": "Контрастная обводка синего акцента без смысловой нагрузки"
   },
   {
     "name": "color.border.accent.red.soft",
-    "cssVar": "--color-border-accent-red-soft"
+    "cssVar": "--color-border-accent-red-soft",
+    "description": "Слабая обводка красного акцента без смысловой нагрузки"
   },
   {
     "name": "color.border.accent.red.default",
-    "cssVar": "--color-border-accent-red-default"
+    "cssVar": "--color-border-accent-red-default",
+    "description": "Контрастная обводка красного акцента без смысловой нагрузки"
   },
   {
     "name": "color.border.accent.yellow.soft",
-    "cssVar": "--color-border-accent-yellow-soft"
+    "cssVar": "--color-border-accent-yellow-soft",
+    "description": "Слабая обводка жёлтого акцента без смысловой нагрузки"
   },
   {
     "name": "color.border.accent.yellow.default",
-    "cssVar": "--color-border-accent-yellow-default"
+    "cssVar": "--color-border-accent-yellow-default",
+    "description": "Контрастная обводка жёлтого акцента без смысловой нагрузки"
   },
   {
     "name": "color.border.accent.green.soft",
-    "cssVar": "--color-border-accent-green-soft"
+    "cssVar": "--color-border-accent-green-soft",
+    "description": "Слабая обводка зелёного акцента без смысловой нагрузки"
   },
   {
     "name": "color.border.accent.green.default",
-    "cssVar": "--color-border-accent-green-default"
+    "cssVar": "--color-border-accent-green-default",
+    "description": "Контрастная обводка зелёного акцента без смысловой нагрузки"
   },
   {
     "name": "color.border.accent.purple.soft",
-    "cssVar": "--color-border-accent-purple-soft"
+    "cssVar": "--color-border-accent-purple-soft",
+    "description": "Слабая обводка фиолетового акцента без смысловой нагрузки"
   },
   {
     "name": "color.border.accent.purple.default",
-    "cssVar": "--color-border-accent-purple-default"
+    "cssVar": "--color-border-accent-purple-default",
+    "description": "Контрастная обводка фиолетового акцента без смысловой нагрузки"
   },
   {
     "name": "color.text.softest",
-    "cssVar": "--color-text-softest"
+    "cssVar": "--color-text-softest",
+    "description": "Самый слабый по контрасту текст. Подходит для плейсхолдеров в активном состоянии, когда текст начинает набираться и незначительных пояснений. Не для важной информации"
   },
   {
     "name": "color.text.softer",
-    "cssVar": "--color-text-softer"
+    "cssVar": "--color-text-softer",
+    "description": "Используется как третичный текст для плейсхолдеров, helper текстов под инпутами, мета-даты, также может быть использован в качестве дополнительного описания под заголовком на белом фоне"
   },
   {
     "name": "color.text.soft",
-    "cssVar": "--color-text-soft"
+    "cssVar": "--color-text-soft",
+    "description": "Используется как второстепенный текст, например в лейблах инпутов, в заголовках таблиц, для вспомогательного текста толщиной regular "
   },
   {
     "name": "color.text.default",
-    "cssVar": "--color-text-default"
+    "cssVar": "--color-text-default",
+    "description": "Основной цвет текста в интерфейсе, в том числе заголовков"
   },
   {
     "name": "color.text.inverse",
-    "cssVar": "--color-text-inverse"
+    "cssVar": "--color-text-inverse",
+    "description": "Текст на контрастных заливках. В тёмной теме инвертируется"
   },
   {
     "name": "color.text.constant-white",
-    "cssVar": "--color-text-constant-white"
+    "cssVar": "--color-text-constant-white",
+    "description": "Всегда белый текст, не меняется при смене темы"
+  },
+  {
+    "name": "color.text.constant-black",
+    "cssVar": "--color-text-constant-black",
+    "description": "Всегда тёмный текст, не меняется при смене темы"
   },
   {
     "name": "color.text.brand.default",
     "cssVar": "--color-text-brand-default",
-    "description": "Везде текст ошибки red-100, но в кнопках red-90"
+    "description": "Текст бренд-цвета"
   },
   {
     "name": "color.text.brand.hover",
-    "cssVar": "--color-text-brand-hover"
+    "cssVar": "--color-text-brand-hover",
+    "description": "Hover для text/brand/default"
   },
   {
     "name": "color.text.brand.active",
-    "cssVar": "--color-text-brand-active"
+    "cssVar": "--color-text-brand-active",
+    "description": "Active для text/brand/default"
+  },
+  {
+    "name": "color.text.brand.constant.default",
+    "cssVar": "--color-text-brand-constant-default",
+    "description": "Текст бренд-цвета, не меняется при смене темы. Для светлого фона"
   },
   {
     "name": "color.text.danger.default",
     "cssVar": "--color-text-danger-default",
-    "description": "Везде текст ошибки red-100, но в кнопках red-90"
+    "description": "Текст состояния danger/error"
   },
   {
     "name": "color.text.danger.hover",
-    "cssVar": "--color-text-danger-hover"
+    "cssVar": "--color-text-danger-hover",
+    "description": "Hover для text/danger/default"
   },
   {
     "name": "color.text.danger.active",
-    "cssVar": "--color-text-danger-active"
+    "cssVar": "--color-text-danger-active",
+    "description": "Active для text/danger/default"
+  },
+  {
+    "name": "color.text.danger.constant.default",
+    "cssVar": "--color-text-danger-constant-default",
+    "description": "Текст состояния danger/error, не меняется при смене темы. Для светлого фона"
   },
   {
     "name": "color.text.warning.default",
-    "cssVar": "--color-text-warning-default"
+    "cssVar": "--color-text-warning-default",
+    "description": "Текст состояния warning"
   },
   {
     "name": "color.text.warning.hover",
     "cssVar": "--color-text-warning-hover",
-    "description": "Везде текст ошибки red-100, но в кнопках red-90"
+    "description": "Hover для text/warning/default"
   },
   {
     "name": "color.text.warning.active",
     "cssVar": "--color-text-warning-active",
-    "description": "Везде текст ошибки red-100, но в кнопках red-90"
+    "description": "Active для text/warning/default"
+  },
+  {
+    "name": "color.text.warning.constant.default",
+    "cssVar": "--color-text-warning-constant-default",
+    "description": "Текст состояния warning, не меняется при смене темы. Для светлого желтого цвета"
   },
   {
     "name": "color.text.success.default",
-    "cssVar": "--color-text-success-default"
+    "cssVar": "--color-text-success-default",
+    "description": "Текст состояния success"
   },
   {
     "name": "color.text.success.hover",
-    "cssVar": "--color-text-success-hover"
+    "cssVar": "--color-text-success-hover",
+    "description": "Hover для text/success/default"
   },
   {
     "name": "color.text.success.active",
-    "cssVar": "--color-text-success-active"
+    "cssVar": "--color-text-success-active",
+    "description": "Active для text/success/default"
+  },
+  {
+    "name": "color.text.success.constant.default",
+    "cssVar": "--color-text-success-constant-default",
+    "description": "Текст состояния success, не меняется при смене темы. Для светлого фона"
   },
   {
     "name": "color.text.info.default",
-    "cssVar": "--color-text-info-default"
+    "cssVar": "--color-text-info-default",
+    "description": "Текст информационного состояния"
   },
   {
     "name": "color.text.info.hover",
-    "cssVar": "--color-text-info-hover"
+    "cssVar": "--color-text-info-hover",
+    "description": "Hover для text/info/default"
   },
   {
     "name": "color.text.info.active",
-    "cssVar": "--color-text-info-active"
+    "cssVar": "--color-text-info-active",
+    "description": "Active для text/info/default"
+  },
+  {
+    "name": "color.text.code.default",
+    "cssVar": "--color-text-code-default",
+    "description": "Текст в стиле кода"
   },
   {
     "name": "color.text.accent.blue",
-    "cssVar": "--color-text-accent-blue"
+    "cssVar": "--color-text-accent-blue",
+    "description": "Текст синего акцента без смысловой нагрузки. Пара: bg/accent/blue/default"
   },
   {
     "name": "color.text.accent.red",
-    "cssVar": "--color-text-accent-red"
+    "cssVar": "--color-text-accent-red",
+    "description": "Текст красного акцента без смысловой нагрузки. Пара: bg/accent/red/default"
   },
   {
     "name": "color.text.accent.yellow",
-    "cssVar": "--color-text-accent-yellow"
+    "cssVar": "--color-text-accent-yellow",
+    "description": "Текст жёлтого акцента без смысловой нагрузки. Пара: bg/accent/yellow/default"
   },
   {
     "name": "color.text.accent.green",
-    "cssVar": "--color-text-accent-green"
+    "cssVar": "--color-text-accent-green",
+    "description": "Текст зелёного акцента без смысловой нагрузки. Пара: bg/accent/green/default"
   },
   {
     "name": "color.text.accent.purple",
-    "cssVar": "--color-text-accent-purple"
+    "cssVar": "--color-text-accent-purple",
+    "description": "Текст фиолетового акцента без смысловой нагрузки. Пара: bg/accent/purple/default"
   },
   {
     "name": "color.icon.default",
-    "cssVar": "--color-icon-default"
+    "cssVar": "--color-icon-default",
+    "description": "Цвет иконок по умолчанию"
   },
   {
     "name": "color.icon.hover",
-    "cssVar": "--color-icon-hover"
+    "cssVar": "--color-icon-hover",
+    "description": "Hover для icon/default"
   },
   {
     "name": "color.icon.active",
-    "cssVar": "--color-icon-active"
+    "cssVar": "--color-icon-active",
+    "description": "Active для icon/default"
   },
   {
     "name": "color.icon.inverse",
-    "cssVar": "--color-icon-inverse"
+    "cssVar": "--color-icon-inverse",
+    "description": "Иконка на контрастных заливках. В тёмной теме инвертируется"
   },
   {
     "name": "color.icon.constant-white",
-    "cssVar": "--color-icon-constant-white"
+    "cssVar": "--color-icon-constant-white",
+    "description": "Всегда белая иконка, не меняется при смене темы"
   },
   {
     "name": "color.icon.bold.default",
-    "cssVar": "--color-icon-bold-default"
+    "cssVar": "--color-icon-bold-default",
+    "description": "Иконка контрастнее icon/default"
   },
   {
     "name": "color.icon.brand.default",
-    "cssVar": "--color-icon-brand-default"
+    "cssVar": "--color-icon-brand-default",
+    "description": "Иконка бренд-цвета"
   },
   {
     "name": "color.icon.brand.hover",
-    "cssVar": "--color-icon-brand-hover"
+    "cssVar": "--color-icon-brand-hover",
+    "description": "Hover для icon/brand/default"
   },
   {
     "name": "color.icon.brand.active",
-    "cssVar": "--color-icon-brand-active"
-  },
-  {
-    "name": "color.icon.brand.bold.default",
-    "cssVar": "--color-icon-brand-bold-default"
-  },
-  {
-    "name": "color.icon.brand.bold.hover",
-    "cssVar": "--color-icon-brand-bold-hover"
-  },
-  {
-    "name": "color.icon.brand.bold.active",
-    "cssVar": "--color-icon-brand-bold-active"
+    "cssVar": "--color-icon-brand-active",
+    "description": "Active для icon/brand/default"
   },
   {
     "name": "color.icon.danger.default",
-    "cssVar": "--color-icon-danger-default"
+    "cssVar": "--color-icon-danger-default",
+    "description": "Иконка состояния danger/error"
   },
   {
     "name": "color.icon.danger.hover",
-    "cssVar": "--color-icon-danger-hover"
+    "cssVar": "--color-icon-danger-hover",
+    "description": "Hover для icon/danger/default"
   },
   {
     "name": "color.icon.danger.active",
-    "cssVar": "--color-icon-danger-active"
+    "cssVar": "--color-icon-danger-active",
+    "description": "Active для icon/danger/default"
   },
   {
     "name": "color.icon.warning.default",
-    "cssVar": "--color-icon-warning-default"
+    "cssVar": "--color-icon-warning-default",
+    "description": "Иконка состояния warning"
   },
   {
     "name": "color.icon.warning.hover",
-    "cssVar": "--color-icon-warning-hover"
+    "cssVar": "--color-icon-warning-hover",
+    "description": "Hover для icon/warning/default"
   },
   {
     "name": "color.icon.warning.active",
-    "cssVar": "--color-icon-warning-active"
+    "cssVar": "--color-icon-warning-active",
+    "description": "Active для icon/warning/default"
   },
   {
     "name": "color.icon.success.default",
-    "cssVar": "--color-icon-success-default"
+    "cssVar": "--color-icon-success-default",
+    "description": "Иконка состояния success"
   },
   {
     "name": "color.icon.success.hover",
-    "cssVar": "--color-icon-success-hover"
+    "cssVar": "--color-icon-success-hover",
+    "description": "Hover для icon/success/default"
   },
   {
     "name": "color.icon.success.active",
-    "cssVar": "--color-icon-success-active"
+    "cssVar": "--color-icon-success-active",
+    "description": "Active для icon/success/default"
   },
   {
     "name": "color.icon.info.default",
-    "cssVar": "--color-icon-info-default"
+    "cssVar": "--color-icon-info-default",
+    "description": "Иконка информационного состояния"
   },
   {
     "name": "color.icon.info.hover",
-    "cssVar": "--color-icon-info-hover"
+    "cssVar": "--color-icon-info-hover",
+    "description": "Hover для icon/info/default"
   },
   {
     "name": "color.icon.info.active",
-    "cssVar": "--color-icon-info-active"
+    "cssVar": "--color-icon-info-active",
+    "description": "Active для icon/info/default"
   },
   {
     "name": "color.icon.accent.blue",
-    "cssVar": "--color-icon-accent-blue"
+    "cssVar": "--color-icon-accent-blue",
+    "description": "Иконка синего акцента без смысловой нагрузки"
   },
   {
     "name": "color.icon.accent.red",
-    "cssVar": "--color-icon-accent-red"
+    "cssVar": "--color-icon-accent-red",
+    "description": "Иконка красного акцента без смысловой нагрузки"
   },
   {
     "name": "color.icon.accent.yellow",
-    "cssVar": "--color-icon-accent-yellow"
+    "cssVar": "--color-icon-accent-yellow",
+    "description": "Иконка жёлтого акцента без смысловой нагрузки"
   },
   {
     "name": "color.icon.accent.green",
-    "cssVar": "--color-icon-accent-green"
+    "cssVar": "--color-icon-accent-green",
+    "description": "Иконка зелёного акцента без смысловой нагрузки"
   },
   {
     "name": "color.icon.accent.purple",
-    "cssVar": "--color-icon-accent-purple"
+    "cssVar": "--color-icon-accent-purple",
+    "description": "Иконка фиолетового акцента без смысловой нагрузки"
   },
   {
     "name": "color.overlay.default",
-    "cssVar": "--color-overlay-default"
+    "cssVar": "--color-overlay-default",
+    "description": "Экранное перекрытие под модальными диалоговыми окнами"
+  },
+  {
+    "name": "color.overlay.bold",
+    "cssVar": "--color-overlay-bold",
+    "description": "Экранное перекрытие с более сильным приглушением фона. Применяется в lightbox"
   },
   {
     "name": "color.hover.default",
-    "cssVar": "--color-hover-default"
+    "cssVar": "--color-hover-default",
+    "description": "Hover по умолчанию для компонентов без собственной шкалы состояний"
   },
   {
     "name": "color.shadow.default",
-    "cssVar": "--color-shadow-default"
+    "cssVar": "--color-shadow-default",
+    "description": "Цвет для эффекта тени"
+  },
+  {
+    "name": "color.gradient.soft",
+    "cssVar": "--color-gradient-soft",
+    "description": "Цвет для градиента со слабым затемнением. Применяется в lightbox"
+  },
+  {
+    "name": "color.gradient.bold",
+    "cssVar": "--color-gradient-bold",
+    "description": "Цвет для градиента с сильным затемнением. Применяется в lightbox"
   }
 ];
 
@@ -1413,6 +1603,94 @@ export const primitiveColorGroups: Record<string, { name: string; cssVar: string
     {
       "name": "purple-100",
       "cssVar": "--primitive-purple-100"
+    },
+    {
+      "name": "purple-110",
+      "cssVar": "--primitive-purple-110"
+    },
+    {
+      "name": "purple-120",
+      "cssVar": "--primitive-purple-120"
+    },
+    {
+      "name": "purple-130",
+      "cssVar": "--primitive-purple-130"
+    },
+    {
+      "name": "purple-140",
+      "cssVar": "--primitive-purple-140"
+    },
+    {
+      "name": "purple-150",
+      "cssVar": "--primitive-purple-150"
+    }
+  ],
+  "purple-alpha": [
+    {
+      "name": "purple-alpha-10",
+      "cssVar": "--primitive-purple-alpha-10"
+    },
+    {
+      "name": "purple-alpha-20",
+      "cssVar": "--primitive-purple-alpha-20"
+    },
+    {
+      "name": "purple-alpha-30",
+      "cssVar": "--primitive-purple-alpha-30"
+    },
+    {
+      "name": "purple-alpha-40",
+      "cssVar": "--primitive-purple-alpha-40"
+    },
+    {
+      "name": "purple-alpha-50",
+      "cssVar": "--primitive-purple-alpha-50"
+    },
+    {
+      "name": "purple-alpha-60",
+      "cssVar": "--primitive-purple-alpha-60"
+    },
+    {
+      "name": "purple-alpha-70",
+      "cssVar": "--primitive-purple-alpha-70"
+    },
+    {
+      "name": "purple-alpha-80",
+      "cssVar": "--primitive-purple-alpha-80"
+    },
+    {
+      "name": "purple-alpha-90",
+      "cssVar": "--primitive-purple-alpha-90"
+    },
+    {
+      "name": "purple-alpha-100",
+      "cssVar": "--primitive-purple-alpha-100"
+    },
+    {
+      "name": "purple-alpha-110",
+      "cssVar": "--primitive-purple-alpha-110"
+    },
+    {
+      "name": "purple-alpha-120",
+      "cssVar": "--primitive-purple-alpha-120"
+    },
+    {
+      "name": "purple-alpha-130",
+      "cssVar": "--primitive-purple-alpha-130"
+    },
+    {
+      "name": "purple-alpha-140",
+      "cssVar": "--primitive-purple-alpha-140"
+    },
+    {
+      "name": "purple-alpha-150",
+      "cssVar": "--primitive-purple-alpha-150"
+    }
+  ],
+  "pink": [
+    {
+      "name": "pink-100",
+      "cssVar": "--primitive-pink-100"
     }
   ],
   "gray-dark": [
@@ -2033,6 +2311,130 @@ export const primitiveColorGroups: Record<string, { name: string; cssVar: string
     {
       "name": "yellow-dark-alpha-150",
       "cssVar": "--primitive-yellow-dark-alpha-150"
+    }
+  ],
+  "purple-dark": [
+    {
+      "name": "purple-dark-10",
+      "cssVar": "--primitive-purple-dark-10"
+    },
+    {
+      "name": "purple-dark-20",
+      "cssVar": "--primitive-purple-dark-20"
+    },
+    {
+      "name": "purple-dark-30",
+      "cssVar": "--primitive-purple-dark-30"
+    },
+    {
+      "name": "purple-dark-40",
+      "cssVar": "--primitive-purple-dark-40"
+    },
+    {
+      "name": "purple-dark-50",
+      "cssVar": "--primitive-purple-dark-50"
+    },
+    {
+      "name": "purple-dark-60",
+      "cssVar": "--primitive-purple-dark-60"
+    },
+    {
+      "name": "purple-dark-70",
+      "cssVar": "--primitive-purple-dark-70"
+    },
+    {
+      "name": "purple-dark-80",
+      "cssVar": "--primitive-purple-dark-80"
+    },
+    {
+      "name": "purple-dark-90",
+      "cssVar": "--primitive-purple-dark-90"
+    },
+    {
+      "name": "purple-dark-100",
+      "cssVar": "--primitive-purple-dark-100"
+    },
+    {
+      "name": "purple-dark-110",
+      "cssVar": "--primitive-purple-dark-110"
+    },
+    {
+      "name": "purple-dark-120",
+      "cssVar": "--primitive-purple-dark-120"
+    },
+    {
+      "name": "purple-dark-130",
+      "cssVar": "--primitive-purple-dark-130"
+    },
+    {
+      "name": "purple-dark-140",
+      "cssVar": "--primitive-purple-dark-140"
+    },
+    {
+      "name": "purple-dark-150",
+      "cssVar": "--primitive-purple-dark-150"
+    }
+  ],
+  "purple-dark-alpha": [
+    {
+      "name": "purple-dark-alpha-10",
+      "cssVar": "--primitive-purple-dark-alpha-10"
+    },
+    {
+      "name": "purple-dark-alpha-20",
+      "cssVar": "--primitive-purple-dark-alpha-20"
+    },
+    {
+      "name": "purple-dark-alpha-30",
+      "cssVar": "--primitive-purple-dark-alpha-30"
+    },
+    {
+      "name": "purple-dark-alpha-40",
+      "cssVar": "--primitive-purple-dark-alpha-40"
+    },
+    {
+      "name": "purple-dark-alpha-50",
+      "cssVar": "--primitive-purple-dark-alpha-50"
+    },
+    {
+      "name": "purple-dark-alpha-60",
+      "cssVar": "--primitive-purple-dark-alpha-60"
+    },
+    {
+      "name": "purple-dark-alpha-70",
+      "cssVar": "--primitive-purple-dark-alpha-70"
+    },
+    {
+      "name": "purple-dark-alpha-80",
+      "cssVar": "--primitive-purple-dark-alpha-80"
+    },
+    {
+      "name": "purple-dark-alpha-90",
+      "cssVar": "--primitive-purple-dark-alpha-90"
+    },
+    {
+      "name": "purple-dark-alpha-100",
+      "cssVar": "--primitive-purple-dark-alpha-100"
+    },
+    {
+      "name": "purple-dark-alpha-110",
+      "cssVar": "--primitive-purple-dark-alpha-110"
+    },
+    {
+      "name": "purple-dark-alpha-120",
+      "cssVar": "--primitive-purple-dark-alpha-120"
+    },
+    {
+      "name": "purple-dark-alpha-130",
+      "cssVar": "--primitive-purple-dark-alpha-130"
+    },
+    {
+      "name": "purple-dark-alpha-140",
+      "cssVar": "--primitive-purple-dark-alpha-140"
+    },
+    {
+      "name": "purple-dark-alpha-150",
+      "cssVar": "--primitive-purple-dark-alpha-150"
     }
   ]
 };
