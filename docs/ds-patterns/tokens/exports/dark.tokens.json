@@ -1,0 +1,4946 @@
+{
+  "color": {
+    "bg": {
+      "transparent": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 0,
+          "hex": "#FFFFFF"
+        },
+        "$description": "Прозрачный фон для любого элемента",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2060:47979",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:1aa4159bbb3fb765bcb2f6bd5ee97f3ef0e8efdd/-1:-1",
+            "targetVariableName": "color/opacity-0",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "constant-white": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$description": "Всегда белый фон, не меняется при смене темы",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2134:46286",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:91a21491f23d53998a3bef7725f5f197b3e56d27/-1:-1",
+            "targetVariableName": "color/white-100",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "constant-black": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.10196078568696976,
+            0.10980392247438431,
+            0.11372549086809158
+          ],
+          "alpha": 1,
+          "hex": "#1A1C1D"
+        },
+        "$description": "Всегда тёмный фон, не меняется при смене темы",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7252:128301",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:43a70979371a30faf956efee2831e640bda09f97/-1:-1",
+            "targetVariableName": "color/gray/150",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "surface": {
+        "canvas": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.06666667014360428,
+              0.0941176488995552,
+              0.12156862765550613
+            ],
+            "alpha": 1,
+            "hex": "#11181F"
+          },
+          "$description": "Основной фон интерфейса",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1044",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:6876387fc6fd024662a047f680dcef7b02667599/-1:-1",
+              "targetVariableName": "color/gray-dark/10",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "overlay": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1411764770746231,
+              0.16862745583057404,
+              0.20000000298023224
+            ],
+            "alpha": 1,
+            "hex": "#242B33"
+          },
+          "$description": "Фон поверхностей, расположенных поверх интерфейса",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2387:60941",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:a8f0bafe084d7a850ea25493def1ab174ed7ff3a/-1:-1",
+              "targetVariableName": "color/gray-dark/30",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "sunken": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.06666667014360428,
+              0.0941176488995552,
+              0.12156862765550613
+            ],
+            "alpha": 1,
+            "hex": "#11181F"
+          },
+          "$description": "Вспомогательный фон для группировки содержимого. Чаще используется внутри container",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:232:28022",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:6876387fc6fd024662a047f680dcef7b02667599/-1:-1",
+              "targetVariableName": "color/gray-dark/10",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "container": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.1025352030992508,
+                0.1281690150499344,
+                0.15746478736400604
+              ],
+              "alpha": 1,
+              "hex": "#1A2128"
+            },
+            "$description": "Основной фон контейнеров, которые группируют содержимое",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:398:46137",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:3f6943a0e6a7736006f363188afbef77b8937d33/-1:-1",
+                "targetVariableName": "color/gray-dark/20",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8784313797950745,
+                0.9019607901573181,
+                0.9686274528503418
+              ],
+              "alpha": 0.11764705926179886,
+              "hex": "#E0E6F7"
+            },
+            "$description": "Hover для bg/surface/container/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2126:35040",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:e9a07cae4675b355161bce5944345bea95a96b6c/-1:-1",
+                "targetVariableName": "color/gray-dark-alpha/50",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.886274516582489,
+                0.9372549057006836,
+                0.9686274528503418
+              ],
+              "alpha": 0.1568627506494522,
+              "hex": "#E2EFF7"
+            },
+            "$description": "Active для bg/surface/container/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2126:35041",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:d79eddd30e955d5000a82b8fb0e0cf799ec0eee9/-1:-1",
+                "targetVariableName": "color/gray-dark-alpha/60",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        }
+      },
+      "input": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.16862745583057404,
+              0.19607843458652496,
+              0.23137255012989044
+            ],
+            "alpha": 1,
+            "hex": "#2B323B"
+          },
+          "$description": "Фон полей ввода (input, select, textarea)",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2095:57053",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ddc30ff764df74c8f9463648b6636917d37ee42f/-1:-1",
+              "targetVariableName": "color/gray-dark/40",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "alternative": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1025352030992508,
+              0.1281690150499344,
+              0.15746478736400604
+            ],
+            "alpha": 1,
+            "hex": "#1A2128"
+          },
+          "$description": "Альтернативный фон полей ввода (input, select, textarea)",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2095:57054",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:3f6943a0e6a7736006f363188afbef77b8937d33/-1:-1",
+              "targetVariableName": "color/gray-dark/20",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      },
+      "brand": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1921568661928177,
+              0.5058823823928833,
+              0.95686274766922
+            ],
+            "alpha": 1,
+            "hex": "#3181F4"
+          },
+          "$description": "Основной акцентный фон",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1079",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:b77c075ec43b983a30ba0f27efa0818d960704d3/-1:-1",
+              "targetVariableName": "color/blue-dark/100",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.16862745583057404,
+              0.4431372582912445,
+              0.8392156958580017
+            ],
+            "alpha": 1,
+            "hex": "#2B71D6"
+          },
+          "$description": "Hover для bg/brand/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1080",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:02c8fac97c970b2cb7aafbd09c68a16461c850b8/-1:-1",
+              "targetVariableName": "color/blue-dark/90",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.16470588743686676,
+              0.38823530077934265,
+              0.7019608020782471
+            ],
+            "alpha": 1,
+            "hex": "#2A63B3"
+          },
+          "$description": "Active для bg/brand/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1081",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:4aca00d9d5a6aead9ea157b1a8b216478390e4e5/-1:-1",
+              "targetVariableName": "color/blue-dark/80",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "softer": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.12156862765550613,
+                0.19607843458652496,
+                0.29411765933036804
+              ],
+              "alpha": 1,
+              "hex": "#1F324B"
+            },
+            "$description": "Приглушённый акцентный фон для интерактивных элементов",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:91:15192",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:dcf86ad52686d79412c2de71f985869c314b7244/-1:-1",
+                "targetVariableName": "color/blue-dark/30",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.13333334028720856,
+                0.23529411852359772,
+                0.3803921639919281
+              ],
+              "alpha": 1,
+              "hex": "#223C61"
+            },
+            "$description": "Hover для bg/brand/softer/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:91:15193",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:5e3f560a7e1b18b6c148aaeddeef7de6dab020cd/-1:-1",
+                "targetVariableName": "color/blue-dark/50",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.1411764770746231,
+                0.27843138575553894,
+                0.46666666865348816
+              ],
+              "alpha": 1,
+              "hex": "#244777"
+            },
+            "$description": "Active для bg/brand/softer/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:91:15194",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:62ea0f4e2ecdb63084983331839185ccb5b9a23d/-1:-1",
+                "targetVariableName": "color/blue-dark/60",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        },
+        "soft": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.1921568661928177,
+                0.5058823823928833,
+                0.95686274766922
+              ],
+              "alpha": 0.16078431904315948,
+              "hex": "#3181F4"
+            },
+            "$description": "Мягкий акцентный фон для подсветки информации",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2247:89692",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:74c8e6b123281e70697e729f089346501b2f06c6/-1:-1",
+                "targetVariableName": "color/blue-dark-alpha/30",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.1921568661928177,
+                0.5058823823928833,
+                0.95686274766922
+              ],
+              "alpha": 0.21176470816135406,
+              "hex": "#3181F4"
+            },
+            "$description": "Hover для bg/brand/soft/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2247:89693",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:b212c43cea8223c5bb56c45eba410bdee4c8f524/-1:-1",
+                "targetVariableName": "color/blue-dark-alpha/40",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.1921568661928177,
+                0.5058823823928833,
+                0.95686274766922
+              ],
+              "alpha": 0.2705882489681244,
+              "hex": "#3181F4"
+            },
+            "$description": "Active для bg/brand/soft/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2247:89694",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:f1df714d0c75fa84323f408033f4c694bd5bdca3/-1:-1",
+                "targetVariableName": "color/blue-dark-alpha/50",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        },
+        "bold": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.5137255191802979,
+                0.6980392336845398,
+                0.9803921580314636
+              ],
+              "alpha": 1,
+              "hex": "#83B2FA"
+            },
+            "$description": "Контрастный акцентный фон",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4787:215131",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:44d008715802da71b4cbf0399b64fecd94211490/-1:-1",
+                "targetVariableName": "color/blue-dark/120",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.27450981736183167,
+                0.5568627715110779,
+                0.9764705896377563
+              ],
+              "alpha": 1,
+              "hex": "#468EF9"
+            },
+            "$description": "Hover для bg/brand/bold/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4787:215132",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:e4e0aa3bd5ce28ccb33ba0fcf67f753518a0695a/-1:-1",
+                "targetVariableName": "color/blue-dark/110",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.1921568661928177,
+                0.5058823823928833,
+                0.95686274766922
+              ],
+              "alpha": 1,
+              "hex": "#3181F4"
+            },
+            "$description": "Active для bg/brand/bold/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:4787:215133",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:b77c075ec43b983a30ba0f27efa0818d960704d3/-1:-1",
+                "targetVariableName": "color/blue-dark/100",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        }
+      },
+      "neutral": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8784313797950745,
+              0.9019607901573181,
+              0.9686274528503418
+            ],
+            "alpha": 0.11764705926179886,
+            "hex": "#E0E6F7"
+          },
+          "$description": "Основной нейтральный фон. Подходит для интерактивных элементов и как самостоятельный фон",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:104:15205",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e9a07cae4675b355161bce5944345bea95a96b6c/-1:-1",
+              "targetVariableName": "color/gray-dark-alpha/50",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.886274516582489,
+              0.9372549057006836,
+              0.9686274528503418
+            ],
+            "alpha": 0.1568627506494522,
+            "hex": "#E2EFF7"
+          },
+          "$description": "Hover для bg/neutral/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:407:46097",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:d79eddd30e955d5000a82b8fb0e0cf799ec0eee9/-1:-1",
+              "targetVariableName": "color/gray-dark-alpha/60",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.886274516582489,
+              0.929411768913269,
+              0.9607843160629272
+            ],
+            "alpha": 0.22745098173618317,
+            "hex": "#E2EDF5"
+          },
+          "$description": "Active для bg/neutral/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:407:46098",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:41292c3826cafd8562a4d2ab819a45832cf9f638/-1:-1",
+              "targetVariableName": "color/gray-dark-alpha/70",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "soft": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                1,
+                1
+              ],
+              "alpha": 0,
+              "hex": "#FFFFFF"
+            },
+            "$description": "Изначально прозрачный фон, подсвечивается при hover и active",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2453:34004",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1aa4159bbb3fb765bcb2f6bd5ee97f3ef0e8efdd/-1:-1",
+                "targetVariableName": "color/opacity-0",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8784313797950745,
+                0.9019607901573181,
+                0.9686274528503418
+              ],
+              "alpha": 0.11764705926179886,
+              "hex": "#E0E6F7"
+            },
+            "$description": "Hover для bg/neutral/soft/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2453:34005",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:e9a07cae4675b355161bce5944345bea95a96b6c/-1:-1",
+                "targetVariableName": "color/gray-dark-alpha/50",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.886274516582489,
+                0.9372549057006836,
+                0.9686274528503418
+              ],
+              "alpha": 0.1568627506494522,
+              "hex": "#E2EFF7"
+            },
+            "$description": "Active для bg/neutral/soft/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2453:34006",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:d79eddd30e955d5000a82b8fb0e0cf799ec0eee9/-1:-1",
+                "targetVariableName": "color/gray-dark-alpha/60",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        },
+        "bold": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.886274516582489,
+                0.9372549057006836,
+                0.9686274528503418
+              ],
+              "alpha": 0.1568627506494522,
+              "hex": "#E2EFF7"
+            },
+            "$description": "Нейтральный фон контрастнее default. Для элементов поверх bg/neutral/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2030:52815",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:d79eddd30e955d5000a82b8fb0e0cf799ec0eee9/-1:-1",
+                "targetVariableName": "color/gray-dark-alpha/60",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.886274516582489,
+                0.929411768913269,
+                0.9607843160629272
+              ],
+              "alpha": 0.22745098173618317,
+              "hex": "#E2EDF5"
+            },
+            "$description": "Hover для bg/neutral/bold/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2030:52816",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:41292c3826cafd8562a4d2ab819a45832cf9f638/-1:-1",
+                "targetVariableName": "color/gray-dark-alpha/70",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8941176533699036,
+                0.9215686321258545,
+                0.9529411792755127
+              ],
+              "alpha": 0.30980393290519714,
+              "hex": "#E4EBF3"
+            },
+            "$description": "Active для bg/neutral/bold/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2030:52817",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:669bd9249c84383237cc1f45f3c7fef293bbc751/-1:-1",
+                "targetVariableName": "color/gray-dark-alpha/80",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        },
+        "bolder": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9137254953384399,
+                0.9333333373069763,
+                0.9529411792755127
+              ],
+              "alpha": 0.5411764979362488,
+              "hex": "#E9EEF3"
+            },
+            "$description": "Нейтральный фон контрастнее bold",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:60:1070",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:18b629da32e65cddd1dd2ace212c074e69ef640d/-1:-1",
+                "targetVariableName": "color/gray-dark-alpha/90",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9215686321258545,
+                0.9372549057006836,
+                0.9529411792755127
+              ],
+              "alpha": 0.6313725709915161,
+              "hex": "#EBEFF3"
+            },
+            "$description": "Hover для bg/neutral/bolder/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:60:1071",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:6c9484593a3caea2209da5c493bd28cade263b9f/-1:-1",
+                "targetVariableName": "color/gray-dark-alpha/100",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9176470637321472,
+                0.9372549057006836,
+                0.9529411792755127
+              ],
+              "alpha": 0.7215686440467834,
+              "hex": "#EAEFF3"
+            },
+            "$description": "Active для bg/neutral/bolder/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:60:1072",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2d52e4ad2605c4d87e31da0d08fabb74f37acf6f/-1:-1",
+                "targetVariableName": "color/gray-dark-alpha/110",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        },
+        "boldest": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.7803921699523926,
+                0.7960784435272217,
+                0.8117647171020508
+              ],
+              "alpha": 1,
+              "hex": "#C7CBCF"
+            },
+            "$description": "Самый контрастный нейтральный фон",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2041:54891",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:e54a98cc45bf1d8fd1763f36ab6d9f4d01b22a75/-1:-1",
+                "targetVariableName": "color/gray-dark/120",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8588235378265381,
+                0.8745098114013672,
+                0.886274516582489
+              ],
+              "alpha": 1,
+              "hex": "#DBDFE2"
+            },
+            "$description": "Hover для bg/neutral/boldest/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2041:54892",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:868eb9b58d41764458139cc053c7eaa0b4b575bf/-1:-1",
+                "targetVariableName": "color/gray-dark/130",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8941176533699036,
+                0.9098039269447327,
+                0.9215686321258545
+              ],
+              "alpha": 1,
+              "hex": "#E4E8EB"
+            },
+            "$description": "Active для bg/neutral/boldest/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2041:54893",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:d6294b704e538bcfb543720362d2c8022aeb2d60/-1:-1",
+                "targetVariableName": "color/gray-dark/140",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        }
+      },
+      "danger": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.2235294133424759,
+              0.14901961386203766,
+              0.1725490242242813
+            ],
+            "alpha": 1,
+            "hex": "#39262C"
+          },
+          "$description": "Светлый фон состояния danger/error",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1082",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:f1e535a65ae890030ed1ffa29d482f0456faddf0/-1:-1",
+              "targetVariableName": "color/red-dark/30",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.26274511218070984,
+              0.15294118225574493,
+              0.18039216101169586
+            ],
+            "alpha": 1,
+            "hex": "#43272E"
+          },
+          "$description": "Hover для bg/danger/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1083",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:6863a638dd3a4c2b73bd337f5ffd4980f44e3976/-1:-1",
+              "targetVariableName": "color/red-dark/40",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.30980393290519714,
+              0.16078431904315948,
+              0.18431372940540314
+            ],
+            "alpha": 1,
+            "hex": "#4F292F"
+          },
+          "$description": "Active для bg/danger/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1084",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:fbd15a6ecbe32d0b01a1202bc163d1f3a7a5796c/-1:-1",
+              "targetVariableName": "color/red-dark/50",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "bold": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8627451062202454,
+                0.24313725531101227,
+                0.25882354378700256
+              ],
+              "alpha": 1,
+              "hex": "#DC3E42"
+            },
+            "$description": "Контрастный фон состояния danger/error",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:111:15215",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:5ec45480f6512698cb76f926d45d52669c4e83dc/-1:-1",
+                "targetVariableName": "color/red-dark/100",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.772549033164978,
+                0.1882352977991104,
+                0.21176470816135406
+              ],
+              "alpha": 1,
+              "hex": "#C53036"
+            },
+            "$description": "Hover для bg/danger/bold/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:111:15216",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:de272ce9dd0d69104038ff4a6da393211aaa268b/-1:-1",
+                "targetVariableName": "color/red-dark/90",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6196078658103943,
+                0.2078431397676468,
+                0.22745098173618317
+              ],
+              "alpha": 1,
+              "hex": "#9E353A"
+            },
+            "$description": "Active для bg/danger/bold/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:412:49712",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2f933dbaa036265cfbf6f50b39aa4ca3acc7558c/-1:-1",
+                "targetVariableName": "color/red-dark/80",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        }
+      },
+      "warning": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.24705882370471954,
+              0.21960784494876862,
+              0.15294118225574493
+            ],
+            "alpha": 1,
+            "hex": "#3F3827"
+          },
+          "$description": "Светлый фон состояния warning",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1085",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:93cdc16af1736fedb97d29f33b35754b69c8cb84/-1:-1",
+              "targetVariableName": "color/yellow-dark/30",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.29411765933036804,
+              0.250980406999588,
+              0.15294118225574493
+            ],
+            "alpha": 1,
+            "hex": "#4B4027"
+          },
+          "$description": "Hover для bg/warning/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1086",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:95c29fca3446ca5cb3b33de34f88f3c7311c4a83/-1:-1",
+              "targetVariableName": "color/yellow-dark/40",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.3450980484485626,
+              0.2823529541492462,
+              0.15294118225574493
+            ],
+            "alpha": 1,
+            "hex": "#584827"
+          },
+          "$description": "Active для bg/warning/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1087",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:b65fd3709b83c84c41698a2c4b5127bdfa43ddde/-1:-1",
+              "targetVariableName": "color/yellow-dark/50",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "bold": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                1,
+                0.772549033164978,
+                0.239215686917305
+              ],
+              "alpha": 1,
+              "hex": "#FFC53D"
+            },
+            "$description": "Контрастный фон состояния warning",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:412:49713",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:e4372739f5e7e5412c486fbdc3faca6b2ca7f853/-1:-1",
+                "targetVariableName": "color/yellow-dark/110",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.8980392217636108,
+                0.6705882549285889,
+                0.15294118225574493
+              ],
+              "alpha": 1,
+              "hex": "#E5AB27"
+            },
+            "$description": "Hover для bg/warning/bold/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:412:49714",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:3d22267221550b161015ca61de18cff89cad80f3/-1:-1",
+                "targetVariableName": "color/yellow-dark/100",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.800000011920929,
+                0.5764706134796143,
+                0.11372549086809158
+              ],
+              "alpha": 1,
+              "hex": "#CC931D"
+            },
+            "$description": "Active для bg/warning/bold/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:412:49715",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:b546c48aaad34bcad29ce34cebb645d023f0bb67/-1:-1",
+                "targetVariableName": "color/yellow-dark/90",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        }
+      },
+      "success": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.11372549086809158,
+              0.2078431397676468,
+              0.1921568661928177
+            ],
+            "alpha": 1,
+            "hex": "#1D3531"
+          },
+          "$description": "Светлый фон состояния success",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1088",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:03713d46371fbccbd6e964cf60f943a6bcde020b/-1:-1",
+              "targetVariableName": "color/green-dark/30",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.11764705926179886,
+              0.23137255012989044,
+              0.20000000298023224
+            ],
+            "alpha": 1,
+            "hex": "#1E3B33"
+          },
+          "$description": "Hover для bg/success/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1089",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:02b077830edf03d6fe9ffab0bfbf407c4a33c9f4/-1:-1",
+              "targetVariableName": "color/green-dark/40",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.11764705926179886,
+              0.25882354378700256,
+              0.21176470816135406
+            ],
+            "alpha": 1,
+            "hex": "#1E4236"
+          },
+          "$description": "Active для bg/success/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1090",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:932955afa0e59138694669d1e70f54085b8d736b/-1:-1",
+              "targetVariableName": "color/green-dark/50",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "bold": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.125490203499794,
+                0.5215686559677124,
+                0.2823529541492462
+              ],
+              "alpha": 1,
+              "hex": "#208548"
+            },
+            "$description": "Контрастный фон состояния success",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:412:49716",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:c509e8f04fdca0aa7dea7d0a261a867b4ad82540/-1:-1",
+                "targetVariableName": "color/green-dark/90",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.13333334028720856,
+                0.4431372582912445,
+                0.2705882489681244
+              ],
+              "alpha": 1,
+              "hex": "#227145"
+            },
+            "$description": "Hover для bg/success/bold/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:412:49717",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:eda780fc6da924fef6da2d32a89ad435340b49b8/-1:-1",
+                "targetVariableName": "color/green-dark/80",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.12941177189350128,
+                0.37254902720451355,
+                0.24705882370471954
+              ],
+              "alpha": 1,
+              "hex": "#215F3F"
+            },
+            "$description": "Active для bg/success/bold/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:412:49718",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:c82e146c834a114f4833ab6baeaecdd33880f82c/-1:-1",
+                "targetVariableName": "color/green-dark/70",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        }
+      },
+      "info": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.11764705926179886,
+              0.1764705926179886,
+              0.2549019753932953
+            ],
+            "alpha": 1,
+            "hex": "#1E2D41"
+          },
+          "$description": "Светлый фон информационного состояния или процесса в стадии выполнения",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2116:32443",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:a4cb6622a3b47403ffc92b675215a426e8eb48c5/-1:-1",
+              "targetVariableName": "color/blue-dark/20",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.12156862765550613,
+              0.19607843458652496,
+              0.29411765933036804
+            ],
+            "alpha": 1,
+            "hex": "#1F324B"
+          },
+          "$description": "Hover для bg/info/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2116:32445",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:dcf86ad52686d79412c2de71f985869c314b7244/-1:-1",
+              "targetVariableName": "color/blue-dark/30",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.125490203499794,
+              0.21568627655506134,
+              0.33725491166114807
+            ],
+            "alpha": 1,
+            "hex": "#203756"
+          },
+          "$description": "Active для bg/info/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2116:32446",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:9d84ccc2441b3bc47c9f7ba8f00fd1cecbbc11a4/-1:-1",
+              "targetVariableName": "color/blue-dark/40",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      },
+      "accent": {
+        "blue": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.13333334028720856,
+                0.23529411852359772,
+                0.3803921639919281
+              ],
+              "alpha": 1,
+              "hex": "#223C61"
+            },
+            "$description": "Светло-голубой фон без смысловой нагрузки. Пара: text/accent/blue",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2198:49524",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:5e3f560a7e1b18b6c148aaeddeef7de6dab020cd/-1:-1",
+                "targetVariableName": "color/blue-dark/50",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.1411764770746231,
+                0.27843138575553894,
+                0.46666666865348816
+              ],
+              "alpha": 1,
+              "hex": "#244777"
+            },
+            "$description": "Hover для bg/accent/blue/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2198:49525",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:62ea0f4e2ecdb63084983331839185ccb5b9a23d/-1:-1",
+                "targetVariableName": "color/blue-dark/60",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.15294118225574493,
+                0.3294117748737335,
+                0.5803921818733215
+              ],
+              "alpha": 1,
+              "hex": "#275494"
+            },
+            "$description": "Active для bg/accent/blue/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2198:49526",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:54d0b77543014be6b9a57f1681898be7138575d0/-1:-1",
+                "targetVariableName": "color/blue-dark/70",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "bold": {
+            "default": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.1921568661928177,
+                  0.5058823823928833,
+                  0.95686274766922
+                ],
+                "alpha": 1,
+                "hex": "#3181F4"
+              },
+              "$description": "Тёмно-синий фон без смысловой нагрузки. Пара: text/constant-white",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:60:1058",
+                "com.figma.scopes": [
+                  "ALL_SCOPES"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:b77c075ec43b983a30ba0f27efa0818d960704d3/-1:-1",
+                  "targetVariableName": "color/blue-dark/100",
+                  "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                  "targetVariableSetName": "primitive"
+                }
+              }
+            },
+            "hover": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.16862745583057404,
+                  0.4431372582912445,
+                  0.8392156958580017
+                ],
+                "alpha": 1,
+                "hex": "#2B71D6"
+              },
+              "$description": "Hover для bg/accent/blue/bold/default",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:60:1059",
+                "com.figma.scopes": [
+                  "ALL_SCOPES"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:02c8fac97c970b2cb7aafbd09c68a16461c850b8/-1:-1",
+                  "targetVariableName": "color/blue-dark/90",
+                  "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                  "targetVariableSetName": "primitive"
+                }
+              }
+            },
+            "active": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.16470588743686676,
+                  0.38823530077934265,
+                  0.7019608020782471
+                ],
+                "alpha": 1,
+                "hex": "#2A63B3"
+              },
+              "$description": "Active для bg/accent/blue/bold/default",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:60:1060",
+                "com.figma.scopes": [
+                  "ALL_SCOPES"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:4aca00d9d5a6aead9ea157b1a8b216478390e4e5/-1:-1",
+                  "targetVariableName": "color/blue-dark/80",
+                  "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                  "targetVariableSetName": "primitive"
+                }
+              }
+            }
+          }
+        },
+        "red": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.2235294133424759,
+                0.14901961386203766,
+                0.1725490242242813
+              ],
+              "alpha": 1,
+              "hex": "#39262C"
+            },
+            "$description": "Светло-красный фон без смысловой нагрузки. Пара: text/accent/red",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2198:49599",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:f1e535a65ae890030ed1ffa29d482f0456faddf0/-1:-1",
+                "targetVariableName": "color/red-dark/30",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.26274511218070984,
+                0.15294118225574493,
+                0.18039216101169586
+              ],
+              "alpha": 1,
+              "hex": "#43272E"
+            },
+            "$description": "Hover для bg/accent/red/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2198:49600",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:6863a638dd3a4c2b73bd337f5ffd4980f44e3976/-1:-1",
+                "targetVariableName": "color/red-dark/40",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.30980393290519714,
+                0.16078431904315948,
+                0.18431372940540314
+              ],
+              "alpha": 1,
+              "hex": "#4F292F"
+            },
+            "$description": "Active для bg/accent/red/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2198:49601",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:fbd15a6ecbe32d0b01a1202bc163d1f3a7a5796c/-1:-1",
+                "targetVariableName": "color/red-dark/50",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "bold": {
+            "default": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.8627451062202454,
+                  0.24313725531101227,
+                  0.25882354378700256
+                ],
+                "alpha": 1,
+                "hex": "#DC3E42"
+              },
+              "$description": "Тёмно-красный фон без смысловой нагрузки. Пара: text/constant-white",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:407:46088",
+                "com.figma.scopes": [
+                  "ALL_SCOPES"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:5ec45480f6512698cb76f926d45d52669c4e83dc/-1:-1",
+                  "targetVariableName": "color/red-dark/100",
+                  "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                  "targetVariableSetName": "primitive"
+                }
+              }
+            },
+            "hover": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.772549033164978,
+                  0.1882352977991104,
+                  0.21176470816135406
+                ],
+                "alpha": 1,
+                "hex": "#C53036"
+              },
+              "$description": "Hover для bg/accent/red/bold/default",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:407:46089",
+                "com.figma.scopes": [
+                  "ALL_SCOPES"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:de272ce9dd0d69104038ff4a6da393211aaa268b/-1:-1",
+                  "targetVariableName": "color/red-dark/90",
+                  "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                  "targetVariableSetName": "primitive"
+                }
+              }
+            },
+            "active": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.6196078658103943,
+                  0.2078431397676468,
+                  0.22745098173618317
+                ],
+                "alpha": 1,
+                "hex": "#9E353A"
+              },
+              "$description": "Active для bg/accent/red/bold/default",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:407:46090",
+                "com.figma.scopes": [
+                  "ALL_SCOPES"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:2f933dbaa036265cfbf6f50b39aa4ca3acc7558c/-1:-1",
+                  "targetVariableName": "color/red-dark/80",
+                  "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                  "targetVariableSetName": "primitive"
+                }
+              }
+            }
+          }
+        },
+        "yellow": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.24705882370471954,
+                0.21960784494876862,
+                0.15294118225574493
+              ],
+              "alpha": 1,
+              "hex": "#3F3827"
+            },
+            "$description": "Светло-жёлтый фон без смысловой нагрузки. Пара: text/accent/yellow",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2198:49638",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:93cdc16af1736fedb97d29f33b35754b69c8cb84/-1:-1",
+                "targetVariableName": "color/yellow-dark/30",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.29411765933036804,
+                0.250980406999588,
+                0.15294118225574493
+              ],
+              "alpha": 1,
+              "hex": "#4B4027"
+            },
+            "$description": "Hover для bg/accent/yellow/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2198:49639",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:95c29fca3446ca5cb3b33de34f88f3c7311c4a83/-1:-1",
+                "targetVariableName": "color/yellow-dark/40",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.3450980484485626,
+                0.2823529541492462,
+                0.15294118225574493
+              ],
+              "alpha": 1,
+              "hex": "#584827"
+            },
+            "$description": "Active для bg/accent/yellow/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2198:49640",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:b65fd3709b83c84c41698a2c4b5127bdfa43ddde/-1:-1",
+                "targetVariableName": "color/yellow-dark/50",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "bold": {
+            "default": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  1,
+                  0.772549033164978,
+                  0.239215686917305
+                ],
+                "alpha": 1,
+                "hex": "#FFC53D"
+              },
+              "$description": "Тёмно-жёлтый фон без смысловой нагрузки. Пара: text/warning/constant/default",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:407:46091",
+                "com.figma.scopes": [
+                  "ALL_SCOPES"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:e4372739f5e7e5412c486fbdc3faca6b2ca7f853/-1:-1",
+                  "targetVariableName": "color/yellow-dark/110",
+                  "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                  "targetVariableSetName": "primitive"
+                }
+              }
+            },
+            "hover": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.8980392217636108,
+                  0.6705882549285889,
+                  0.15294118225574493
+                ],
+                "alpha": 1,
+                "hex": "#E5AB27"
+              },
+              "$description": "Hover для bg/accent/yellow/bold/default",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:407:46092",
+                "com.figma.scopes": [
+                  "ALL_SCOPES"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:3d22267221550b161015ca61de18cff89cad80f3/-1:-1",
+                  "targetVariableName": "color/yellow-dark/100",
+                  "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                  "targetVariableSetName": "primitive"
+                }
+              }
+            },
+            "active": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.800000011920929,
+                  0.5764706134796143,
+                  0.11372549086809158
+                ],
+                "alpha": 1,
+                "hex": "#CC931D"
+              },
+              "$description": "Active для bg/accent/yellow/bold/default",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:407:46093",
+                "com.figma.scopes": [
+                  "ALL_SCOPES"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:b546c48aaad34bcad29ce34cebb645d023f0bb67/-1:-1",
+                  "targetVariableName": "color/yellow-dark/90",
+                  "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                  "targetVariableSetName": "primitive"
+                }
+              }
+            }
+          }
+        },
+        "green": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.11372549086809158,
+                0.2078431397676468,
+                0.1921568661928177
+              ],
+              "alpha": 1,
+              "hex": "#1D3531"
+            },
+            "$description": "Светло-зелёный фон без смысловой нагрузки. Пара: text/accent/green",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2198:49677",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:03713d46371fbccbd6e964cf60f943a6bcde020b/-1:-1",
+                "targetVariableName": "color/green-dark/30",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.11764705926179886,
+                0.23137255012989044,
+                0.20000000298023224
+              ],
+              "alpha": 1,
+              "hex": "#1E3B33"
+            },
+            "$description": "Hover для bg/accent/green/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2198:49678",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:02b077830edf03d6fe9ffab0bfbf407c4a33c9f4/-1:-1",
+                "targetVariableName": "color/green-dark/40",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.11764705926179886,
+                0.25882354378700256,
+                0.21176470816135406
+              ],
+              "alpha": 1,
+              "hex": "#1E4236"
+            },
+            "$description": "Active для bg/accent/green/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2198:49679",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:932955afa0e59138694669d1e70f54085b8d736b/-1:-1",
+                "targetVariableName": "color/green-dark/50",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "bold": {
+            "default": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.125490203499794,
+                  0.5215686559677124,
+                  0.2823529541492462
+                ],
+                "alpha": 1,
+                "hex": "#208548"
+              },
+              "$description": "Тёмно-зелёный фон без смысловой нагрузки. Пара: text/constant-white",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:407:46094",
+                "com.figma.scopes": [
+                  "ALL_SCOPES"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:c509e8f04fdca0aa7dea7d0a261a867b4ad82540/-1:-1",
+                  "targetVariableName": "color/green-dark/90",
+                  "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                  "targetVariableSetName": "primitive"
+                }
+              }
+            },
+            "hover": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.13333334028720856,
+                  0.4431372582912445,
+                  0.2705882489681244
+                ],
+                "alpha": 1,
+                "hex": "#227145"
+              },
+              "$description": "Hover для bg/accent/green/bold/default",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:407:46095",
+                "com.figma.scopes": [
+                  "ALL_SCOPES"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:eda780fc6da924fef6da2d32a89ad435340b49b8/-1:-1",
+                  "targetVariableName": "color/green-dark/80",
+                  "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                  "targetVariableSetName": "primitive"
+                }
+              }
+            },
+            "active": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.12941177189350128,
+                  0.37254902720451355,
+                  0.24705882370471954
+                ],
+                "alpha": 1,
+                "hex": "#215F3F"
+              },
+              "$description": "Active для bg/accent/green/bold/default",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:407:46096",
+                "com.figma.scopes": [
+                  "ALL_SCOPES"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:c82e146c834a114f4833ab6baeaecdd33880f82c/-1:-1",
+                  "targetVariableName": "color/green-dark/70",
+                  "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                  "targetVariableSetName": "primitive"
+                }
+              }
+            }
+          }
+        },
+        "purple": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.1882352977991104,
+                0.16862745583057404,
+                0.27450981736183167
+              ],
+              "alpha": 1,
+              "hex": "#302B46"
+            },
+            "$description": "Светло-фиолетовый фон без смысловой нагрузки. Пара: text/accent/purple",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2198:53392",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:a713b6799bff288c10b0d32efc1f47a252caefe6/-1:-1",
+                "targetVariableName": "color/purple-dark/30",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "hover": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.21568627655506134,
+                0.18039216101169586,
+                0.30980393290519714
+              ],
+              "alpha": 1,
+              "hex": "#372E4F"
+            },
+            "$description": "Hover для bg/accent/purple/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2198:53393",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:6ddce9df9384417111e9dd0d6aec89e3e83e5ef3/-1:-1",
+                "targetVariableName": "color/purple-dark/40",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "active": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.24705882370471954,
+                0.19607843458652496,
+                0.3529411852359772
+              ],
+              "alpha": 1,
+              "hex": "#3F325A"
+            },
+            "$description": "Active для bg/accent/purple/default",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2198:53394",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:b58ae80a42a1896004b06667039138e2d411c98d/-1:-1",
+                "targetVariableName": "color/purple-dark/50",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "bold": {
+            "default": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.5764706134796143,
+                  0.3137255012989044,
+                  0.8039215803146362
+                ],
+                "alpha": 1,
+                "hex": "#9350CD"
+              },
+              "$description": "Тёмно-фиолетовый фон без смысловой нагрузки. Пара: text/constant-white",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:2198:53391",
+                "com.figma.scopes": [
+                  "ALL_SCOPES"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:b47a3c46c9a885d22b6d5fa6ef210fac1e93b9cf/-1:-1",
+                  "targetVariableName": "color/purple-dark/90",
+                  "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                  "targetVariableSetName": "primitive"
+                }
+              }
+            },
+            "hover": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.47058823704719543,
+                  0.2980392277240753,
+                  0.6470588445663452
+                ],
+                "alpha": 1,
+                "hex": "#784CA5"
+              },
+              "$description": "Hover для bg/accent/purple/bold/default",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:2198:53395",
+                "com.figma.scopes": [
+                  "ALL_SCOPES"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:d68f7c01fd731341e128cefd9b62e11a82d4d3b8/-1:-1",
+                  "targetVariableName": "color/purple-dark/80",
+                  "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                  "targetVariableSetName": "primitive"
+                }
+              }
+            },
+            "active": {
+              "$type": "color",
+              "$value": {
+                "colorSpace": "srgb",
+                "components": [
+                  0.3843137323856354,
+                  0.25882354378700256,
+                  0.5372549295425415
+                ],
+                "alpha": 1,
+                "hex": "#624289"
+              },
+              "$description": "Active для bg/accent/purple/bold/default",
+              "$extensions": {
+                "com.figma.variableId": "VariableID:2198:53396",
+                "com.figma.scopes": [
+                  "ALL_SCOPES"
+                ],
+                "com.figma.aliasData": {
+                  "targetVariableId": "VariableID:3dc957296a8529a9d9d0c5b8c3df1457761f6cf4/-1:-1",
+                  "targetVariableName": "color/purple-dark/70",
+                  "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                  "targetVariableSetName": "primitive"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "border": {
+      "soft": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.20000000298023224,
+            0.22745098173618317,
+            0.26274511218070984
+          ],
+          "alpha": 1,
+          "hex": "#333A43"
+        },
+        "$description": "Слабая обводка. Подходит для разделителей внутри небольших элементов",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:60:1092",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:c3e0741d04fe627b4cacefc696aa1b52debec38c/-1:-1",
+            "targetVariableName": "color/gray-dark/50",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2862745225429535,
+            0.3176470696926117,
+            0.3490196168422699
+          ],
+          "alpha": 1,
+          "hex": "#495159"
+        },
+        "$description": "Обводка элемента по умолчанию. Подходит для разделителей крупных блоков",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:60:1093",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:50e5bbb5b6c2d5a36bacfd35ed7364ea1515ad76/-1:-1",
+            "targetVariableName": "color/gray-dark/70",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "bold": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3529411852359772,
+            0.3803921639919281,
+            0.4117647111415863
+          ],
+          "alpha": 1,
+          "hex": "#5A6169"
+        },
+        "$description": "Усиленная обводка, контрастнее default",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:60:1094",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:ecd321cfc56d90d4ed03251bb958c592b58df0db/-1:-1",
+            "targetVariableName": "color/gray-dark/80",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "bolder": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.545098066329956,
+            0.5686274766921997,
+            0.5921568870544434
+          ],
+          "alpha": 1,
+          "hex": "#8B9197"
+        },
+        "$description": "Самая контрастная нейтральная обводка",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:104:15213",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:62d7ed30191121a8626b14a72248db27d339fbce/-1:-1",
+            "targetVariableName": "color/gray-dark/90",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9215686321258545,
+            0.9333333373069763,
+            0.9450980424880981
+          ],
+          "alpha": 1,
+          "hex": "#EBEEF1"
+        },
+        "$description": "Обводка на контрастных заливках. В тёмной теме инвертируется",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:60:1096",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:8ba6ad49de8cfa896e7cf15f6d637cac8dfef338/-1:-1",
+            "targetVariableName": "color/gray-dark/150",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "constant-white": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$description": "Всегда белая обводка, не меняется при смене темы",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2326:49713",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:91a21491f23d53998a3bef7725f5f197b3e56d27/-1:-1",
+            "targetVariableName": "color/white-100",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "transparent": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 0,
+          "hex": "#FFFFFF"
+        },
+        "$description": "Прозрачная обводка для элементов, у которых обводка появляется в состояниях hover и active",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2575:52086",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:1aa4159bbb3fb765bcb2f6bd5ee97f3ef0e8efdd/-1:-1",
+            "targetVariableName": "color/opacity-0",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "input": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.2862745225429535,
+              0.3176470696926117,
+              0.3490196168422699
+            ],
+            "alpha": 1,
+            "hex": "#495159"
+          },
+          "$description": "Обводка полей ввода (input, select, textarea)",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2095:57146",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:50e5bbb5b6c2d5a36bacfd35ed7364ea1515ad76/-1:-1",
+              "targetVariableName": "color/gray-dark/70",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "alternative": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.2862745225429535,
+              0.3176470696926117,
+              0.3490196168422699
+            ],
+            "alpha": 1,
+            "hex": "#495159"
+          },
+          "$description": "Альтернативная обводка полей ввода (input, select, textarea)",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2095:57147",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:50e5bbb5b6c2d5a36bacfd35ed7364ea1515ad76/-1:-1",
+              "targetVariableName": "color/gray-dark/70",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      },
+      "brand": {
+        "softer": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.13333334028720856,
+              0.23529411852359772,
+              0.3803921639919281
+            ],
+            "alpha": 1,
+            "hex": "#223C61"
+          },
+          "$description": "Самая слабая обводка бренда. Дополняет bg/brand/soft и bg/brand/softer",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2003:47294",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5e3f560a7e1b18b6c148aaeddeef7de6dab020cd/-1:-1",
+              "targetVariableName": "color/blue-dark/50",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "soft": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.15294118225574493,
+              0.3294117748737335,
+              0.5803921818733215
+            ],
+            "alpha": 1,
+            "hex": "#275494"
+          },
+          "$description": "Приглушённая обводка бренда",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2003:47290",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:54d0b77543014be6b9a57f1681898be7138575d0/-1:-1",
+              "targetVariableName": "color/blue-dark/70",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1921568661928177,
+              0.5058823823928833,
+              0.95686274766922
+            ],
+            "alpha": 1,
+            "hex": "#3181F4"
+          },
+          "$description": "Самая контрастная обводка бренда",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2003:47288",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:b77c075ec43b983a30ba0f27efa0818d960704d3/-1:-1",
+              "targetVariableName": "color/blue-dark/100",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      },
+      "danger": {
+        "soft": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.49803921580314636,
+              0.1882352977991104,
+              0.21176470816135406
+            ],
+            "alpha": 1,
+            "hex": "#7F3036"
+          },
+          "$description": "Светлая обводка состояния danger/error",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:88:15191",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:dcb3ca94a808bdf0e130ed6954fcbdf10ba3088a/-1:-1",
+              "targetVariableName": "color/red-dark/70",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9215686321258545,
+              0.3176470696926117,
+              0.3294117748737335
+            ],
+            "alpha": 1,
+            "hex": "#EB5154"
+          },
+          "$description": "Контрастная обводка состояния danger/error",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1103",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ab31590566ba280e92a54f066f471c6b3a3cc350/-1:-1",
+              "targetVariableName": "color/red-dark/110",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      },
+      "warning": {
+        "soft": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.572549045085907,
+              0.4274509847164154,
+              0.14901961386203766
+            ],
+            "alpha": 1,
+            "hex": "#926D26"
+          },
+          "$description": "Светлая обводка состояния warning",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:97:15191",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:0499b59d0ae3866e167767ba144158f64c48e214/-1:-1",
+              "targetVariableName": "color/yellow-dark/70",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.800000011920929,
+              0.5764706134796143,
+              0.11372549086809158
+            ],
+            "alpha": 1,
+            "hex": "#CC931D"
+          },
+          "$description": "Контрастная обводка состояния warning",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1107",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:b546c48aaad34bcad29ce34cebb645d023f0bb67/-1:-1",
+              "targetVariableName": "color/yellow-dark/90",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      },
+      "success": {
+        "soft": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.12941177189350128,
+              0.37254902720451355,
+              0.24705882370471954
+            ],
+            "alpha": 1,
+            "hex": "#215F3F"
+          },
+          "$description": "Светлая обводка состояния success",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:104:15212",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:c82e146c834a114f4833ab6baeaecdd33880f82c/-1:-1",
+              "targetVariableName": "color/green-dark/70",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.14509804546833038,
+              0.5882353186607361,
+              0.32156863808631897
+            ],
+            "alpha": 1,
+            "hex": "#259652"
+          },
+          "$description": "Контрастная обводка состояния success",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:340:46160",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:3ff2e2e2dd14b7dc0f6c3ba188b621c1706d5508/-1:-1",
+              "targetVariableName": "color/green-dark/100",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      },
+      "info": {
+        "soft": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.15294118225574493,
+              0.3294117748737335,
+              0.5803921818733215
+            ],
+            "alpha": 1,
+            "hex": "#275494"
+          },
+          "$description": "Светлая обводка информационного состояния",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2116:32450",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:54d0b77543014be6b9a57f1681898be7138575d0/-1:-1",
+              "targetVariableName": "color/blue-dark/70",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1921568661928177,
+              0.5058823823928833,
+              0.95686274766922
+            ],
+            "alpha": 1,
+            "hex": "#3181F4"
+          },
+          "$description": "Контрастная обводка информационного состояния",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2116:32452",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:b77c075ec43b983a30ba0f27efa0818d960704d3/-1:-1",
+              "targetVariableName": "color/blue-dark/100",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      },
+      "accent": {
+        "blue": {
+          "soft": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.15294118225574493,
+                0.3294117748737335,
+                0.5803921818733215
+              ],
+              "alpha": 1,
+              "hex": "#275494"
+            },
+            "$description": "Слабая обводка синего акцента без смысловой нагрузки",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:60:1100",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:54d0b77543014be6b9a57f1681898be7138575d0/-1:-1",
+                "targetVariableName": "color/blue-dark/70",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.1921568661928177,
+                0.5058823823928833,
+                0.95686274766922
+              ],
+              "alpha": 1,
+              "hex": "#3181F4"
+            },
+            "$description": "Контрастная обводка синего акцента без смысловой нагрузки",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:424:46090",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:b77c075ec43b983a30ba0f27efa0818d960704d3/-1:-1",
+                "targetVariableName": "color/blue-dark/100",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        },
+        "red": {
+          "soft": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6196078658103943,
+                0.2078431397676468,
+                0.22745098173618317
+              ],
+              "alpha": 1,
+              "hex": "#9E353A"
+            },
+            "$description": "Слабая обводка красного акцента без смысловой нагрузки",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:421:46084",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:2f933dbaa036265cfbf6f50b39aa4ca3acc7558c/-1:-1",
+                "targetVariableName": "color/red-dark/80",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.9215686321258545,
+                0.3176470696926117,
+                0.3294117748737335
+              ],
+              "alpha": 1,
+              "hex": "#EB5154"
+            },
+            "$description": "Контрастная обводка красного акцента без смысловой нагрузки",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:424:46089",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:ab31590566ba280e92a54f066f471c6b3a3cc350/-1:-1",
+                "targetVariableName": "color/red-dark/110",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        },
+        "yellow": {
+          "soft": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.7098039388656616,
+                0.5137255191802979,
+                0.14509804546833038
+              ],
+              "alpha": 1,
+              "hex": "#B58325"
+            },
+            "$description": "Слабая обводка жёлтого акцента без смысловой нагрузки",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:421:46086",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:8d25ef1c777b7abd4fb54e994769f5dae9c909c8/-1:-1",
+                "targetVariableName": "color/yellow-dark/80",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.800000011920929,
+                0.5764706134796143,
+                0.11372549086809158
+              ],
+              "alpha": 1,
+              "hex": "#CC931D"
+            },
+            "$description": "Контрастная обводка жёлтого акцента без смысловой нагрузки",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:424:46088",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:b546c48aaad34bcad29ce34cebb645d023f0bb67/-1:-1",
+                "targetVariableName": "color/yellow-dark/90",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        },
+        "green": {
+          "soft": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.13333334028720856,
+                0.4431372582912445,
+                0.2705882489681244
+              ],
+              "alpha": 1,
+              "hex": "#227145"
+            },
+            "$description": "Слабая обводка зелёного акцента без смысловой нагрузки",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:60:1102",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:eda780fc6da924fef6da2d32a89ad435340b49b8/-1:-1",
+                "targetVariableName": "color/green-dark/80",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.14509804546833038,
+                0.5882353186607361,
+                0.32156863808631897
+              ],
+              "alpha": 1,
+              "hex": "#259652"
+            },
+            "$description": "Контрастная обводка зелёного акцента без смысловой нагрузки",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:60:1101",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:3ff2e2e2dd14b7dc0f6c3ba188b621c1706d5508/-1:-1",
+                "targetVariableName": "color/green-dark/100",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        },
+        "purple": {
+          "soft": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.47058823704719543,
+                0.2980392277240753,
+                0.6470588445663452
+              ],
+              "alpha": 1,
+              "hex": "#784CA5"
+            },
+            "$description": "Слабая обводка фиолетового акцента без смысловой нагрузки",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2213:57695",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:d68f7c01fd731341e128cefd9b62e11a82d4d3b8/-1:-1",
+                "targetVariableName": "color/purple-dark/80",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          },
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.6431372761726379,
+                0.3764705955982208,
+                0.8823529481887817
+              ],
+              "alpha": 1,
+              "hex": "#A460E1"
+            },
+            "$description": "Контрастная обводка фиолетового акцента без смысловой нагрузки",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:2213:57696",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:bf15e0f995e6bf648393f80eef72af47f7354546/-1:-1",
+                "targetVariableName": "color/purple-dark/100",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        }
+      }
+    },
+    "text": {
+      "softest": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3529411852359772,
+            0.3803921639919281,
+            0.4117647111415863
+          ],
+          "alpha": 1,
+          "hex": "#5A6169"
+        },
+        "$description": "Самый слабый по контрасту текст. Подходит для плейсхолдеров в активном состоянии, когда текст начинает набираться и незначительных пояснений. Не для важной информации",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:60:1114",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:ecd321cfc56d90d4ed03251bb958c592b58df0db/-1:-1",
+            "targetVariableName": "color/gray-dark/80",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "softer": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.545098066329956,
+            0.5686274766921997,
+            0.5921568870544434
+          ],
+          "alpha": 1,
+          "hex": "#8B9197"
+        },
+        "$description": "Используется как третичный текст для плейсхолдеров, helper текстов под инпутами, мета-даты, также может быть использован в качестве дополнительного описания под заголовком на белом фоне",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:60:1113",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:62d7ed30191121a8626b14a72248db27d339fbce/-1:-1",
+            "targetVariableName": "color/gray-dark/90",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "soft": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6941176652908325,
+            0.7137255072593689,
+            0.7333333492279053
+          ],
+          "alpha": 1,
+          "hex": "#B1B6BB"
+        },
+        "$description": "Используется как второстепенный текст, например в лейблах инпутов, в заголовках таблиц, для вспомогательного текста толщиной regular ",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:60:1112",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:cfcdb27db207082f2b7273352a55e72dc22e3dd4/-1:-1",
+            "targetVariableName": "color/gray-dark/110",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9215686321258545,
+            0.9333333373069763,
+            0.9450980424880981
+          ],
+          "alpha": 1,
+          "hex": "#EBEEF1"
+        },
+        "$description": "Основной цвет текста в интерфейсе, в том числе заголовков",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:60:1111",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:8ba6ad49de8cfa896e7cf15f6d637cac8dfef338/-1:-1",
+            "targetVariableName": "color/gray-dark/150",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1025352030992508,
+            0.1281690150499344,
+            0.15746478736400604
+          ],
+          "alpha": 1,
+          "hex": "#1A2128"
+        },
+        "$description": "Текст на контрастных заливках. В тёмной теме инвертируется",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:60:1116",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3f6943a0e6a7736006f363188afbef77b8937d33/-1:-1",
+            "targetVariableName": "color/gray-dark/20",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "constant-white": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$description": "Всегда белый текст, не меняется при смене темы",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2134:46287",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:91a21491f23d53998a3bef7725f5f197b3e56d27/-1:-1",
+            "targetVariableName": "color/white-100",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "constant-black": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.10196078568696976,
+            0.10980392247438431,
+            0.11372549086809158
+          ],
+          "alpha": 1,
+          "hex": "#1A1C1D"
+        },
+        "$description": "Всегда тёмный текст, не меняется при смене темы",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7252:128319",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:43a70979371a30faf956efee2831e640bda09f97/-1:-1",
+            "targetVariableName": "color/gray/150",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "brand": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.5137255191802979,
+              0.6980392336845398,
+              0.9803921580314636
+            ],
+            "alpha": 1,
+            "hex": "#83B2FA"
+          },
+          "$description": "Текст бренд-цвета",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2003:47357",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:44d008715802da71b4cbf0399b64fecd94211490/-1:-1",
+              "targetVariableName": "color/blue-dark/120",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6745098233222961,
+              0.800000011920929,
+              0.9921568632125854
+            ],
+            "alpha": 1,
+            "hex": "#ACCCFD"
+          },
+          "$description": "Hover для text/brand/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2003:47358",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:64684ea3c04ec2966e6f590b03a4346030d5ee79/-1:-1",
+              "targetVariableName": "color/blue-dark/130",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8117647171020508,
+              0.8745098114013672,
+              0.9764705896377563
+            ],
+            "alpha": 1,
+            "hex": "#CFDFF9"
+          },
+          "$description": "Active для text/brand/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2003:47359",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:6431d18a96b4b504c1615ae9b62d425e07999956/-1:-1",
+              "targetVariableName": "color/blue-dark/140",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "constant": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.07058823853731155,
+                0.38823530077934265,
+                0.7803921699523926
+              ],
+              "alpha": 1,
+              "hex": "#1263C7"
+            },
+            "$description": "Текст бренд-цвета, не меняется при смене темы. Для светлого фона",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:6813:39532",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:1f70fc2292b12d04439d21320c6f52dc6aff860e/-1:-1",
+                "targetVariableName": "color/blue/120",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        }
+      },
+      "danger": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9529411792755127,
+              0.572549045085907,
+              0.5607843399047852
+            ],
+            "alpha": 1,
+            "hex": "#F3928F"
+          },
+          "$description": "Текст состояния danger/error",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1125",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5ef5586c5b4e49c21c27581fd043c9b4e4bfe0cb/-1:-1",
+              "targetVariableName": "color/red-dark/120",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9960784316062927,
+              0.6509804129600525,
+              0.6352941393852234
+            ],
+            "alpha": 1,
+            "hex": "#FEA6A2"
+          },
+          "$description": "Hover для text/danger/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1123",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:abb009d73aa60b04b95354eef087cecd6ee6e002/-1:-1",
+              "targetVariableName": "color/red-dark/130",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              0.7450980544090271,
+              0.7333333492279053
+            ],
+            "alpha": 1,
+            "hex": "#FFBEBB"
+          },
+          "$description": "Active для text/danger/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1124",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:3be9b57308746b1c8ad01b7d864d6286d3c5a949/-1:-1",
+              "targetVariableName": "color/red-dark/140",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "constant": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.7254902124404907,
+                0.16862745583057404,
+                0.20392157137393951
+              ],
+              "alpha": 1,
+              "hex": "#B92B34"
+            },
+            "$description": "Текст состояния danger/error, не меняется при смене темы. Для светлого фона",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:6813:39396",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:f3c2f4215a7690dd576626eb22807b64c6af718d/-1:-1",
+                "targetVariableName": "color/red/120",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        }
+      },
+      "warning": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              0.772549033164978,
+              0.239215686917305
+            ],
+            "alpha": 1,
+            "hex": "#FFC53D"
+          },
+          "$description": "Текст состояния warning",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1118",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e4372739f5e7e5412c486fbdc3faca6b2ca7f853/-1:-1",
+              "targetVariableName": "color/yellow-dark/110",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              0.8392156958580017,
+              0.43921568989753723
+            ],
+            "alpha": 1,
+            "hex": "#FFD670"
+          },
+          "$description": "Hover для text/warning/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:104:15208",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:d1976e53e25c60847332bdba00086aedf5821549/-1:-1",
+              "targetVariableName": "color/yellow-dark/120",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              0.8980392217636108,
+              0.5803921818733215
+            ],
+            "alpha": 1,
+            "hex": "#FFE594"
+          },
+          "$description": "Active для text/warning/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:104:15209",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:acbd20bb4dac4a4f34b76d34430adf7ed09ed5c3/-1:-1",
+              "targetVariableName": "color/yellow-dark/130",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "constant": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.24313725531101227,
+                0.13725490868091583,
+                0.01568627543747425
+              ],
+              "alpha": 1,
+              "hex": "#3E2304"
+            },
+            "$description": "Текст состояния warning, не меняется при смене темы. Для светлого желтого цвета",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:6802:109373",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:54438a5d13c0d205515de810fb9360953b687a6a/-1:-1",
+                "targetVariableName": "color/yellow/150",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        }
+      },
+      "success": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.20392157137393951,
+              0.686274528503418,
+              0.38823530077934265
+            ],
+            "alpha": 1,
+            "hex": "#34AF63"
+          },
+          "$description": "Текст состояния success",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1117",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:cc3ec92623d89e5623ffecf17144afa5cb1e42d7/-1:-1",
+              "targetVariableName": "color/green-dark/120",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.501960813999176,
+              0.8705882430076599,
+              0.6078431606292725
+            ],
+            "alpha": 1,
+            "hex": "#80DE9B"
+          },
+          "$description": "Hover для text/success/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:104:15210",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:1ca0a80a102dd2d69fad076a9b40c211b1559058/-1:-1",
+              "targetVariableName": "color/green-dark/130",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6196078658103943,
+              0.9411764740943909,
+              0.7058823704719543
+            ],
+            "alpha": 1,
+            "hex": "#9EF0B4"
+          },
+          "$description": "Active для text/success/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:104:15211",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:92b966dc6143f575e11a5ef90b89a5ec490a9723/-1:-1",
+              "targetVariableName": "color/green-dark/140",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "constant": {
+          "default": {
+            "$type": "color",
+            "$value": {
+              "colorSpace": "srgb",
+              "components": [
+                0.05882352963089943,
+                0.41960784792900085,
+                0.23529411852359772
+              ],
+              "alpha": 1,
+              "hex": "#0F6B3C"
+            },
+            "$description": "Текст состояния success, не меняется при смене темы. Для светлого фона",
+            "$extensions": {
+              "com.figma.variableId": "VariableID:6813:39533",
+              "com.figma.scopes": [
+                "ALL_SCOPES"
+              ],
+              "com.figma.aliasData": {
+                "targetVariableId": "VariableID:75ac85d1e70ca85d39a7538febabdc23b92c0b46/-1:-1",
+                "targetVariableName": "color/green/130",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            }
+          }
+        }
+      },
+      "info": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.5137255191802979,
+              0.6980392336845398,
+              0.9803921580314636
+            ],
+            "alpha": 1,
+            "hex": "#83B2FA"
+          },
+          "$description": "Текст информационного состояния",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2116:32453",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:44d008715802da71b4cbf0399b64fecd94211490/-1:-1",
+              "targetVariableName": "color/blue-dark/120",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6745098233222961,
+              0.800000011920929,
+              0.9921568632125854
+            ],
+            "alpha": 1,
+            "hex": "#ACCCFD"
+          },
+          "$description": "Hover для text/info/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2122:32461",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:64684ea3c04ec2966e6f590b03a4346030d5ee79/-1:-1",
+              "targetVariableName": "color/blue-dark/130",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8117647171020508,
+              0.8745098114013672,
+              0.9764705896377563
+            ],
+            "alpha": 1,
+            "hex": "#CFDFF9"
+          },
+          "$description": "Active для text/info/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2122:32462",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:6431d18a96b4b504c1615ae9b62d425e07999956/-1:-1",
+              "targetVariableName": "color/blue-dark/140",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      },
+      "code": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8392156958580017,
+              0.20000000298023224,
+              0.5176470875740051
+            ],
+            "alpha": 1,
+            "hex": "#D63384"
+          },
+          "$description": "Текст в стиле кода",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:7252:128298",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:d0f2a621cd1e7852a12143f3f77e0088a945ff2c/-1:-1",
+              "targetVariableName": "color/pink/100",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      },
+      "accent": {
+        "blue": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.5137255191802979,
+              0.6980392336845398,
+              0.9803921580314636
+            ],
+            "alpha": 1,
+            "hex": "#83B2FA"
+          },
+          "$description": "Текст синего акцента без смысловой нагрузки. Пара: bg/accent/blue/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:426:46084",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:44d008715802da71b4cbf0399b64fecd94211490/-1:-1",
+              "targetVariableName": "color/blue-dark/120",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "red": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9529411792755127,
+              0.572549045085907,
+              0.5607843399047852
+            ],
+            "alpha": 1,
+            "hex": "#F3928F"
+          },
+          "$description": "Текст красного акцента без смысловой нагрузки. Пара: bg/accent/red/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:426:46085",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5ef5586c5b4e49c21c27581fd043c9b4e4bfe0cb/-1:-1",
+              "targetVariableName": "color/red-dark/120",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "yellow": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              0.772549033164978,
+              0.239215686917305
+            ],
+            "alpha": 1,
+            "hex": "#FFC53D"
+          },
+          "$description": "Текст жёлтого акцента без смысловой нагрузки. Пара: bg/accent/yellow/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:426:46086",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e4372739f5e7e5412c486fbdc3faca6b2ca7f853/-1:-1",
+              "targetVariableName": "color/yellow-dark/110",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "green": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.20392157137393951,
+              0.686274528503418,
+              0.38823530077934265
+            ],
+            "alpha": 1,
+            "hex": "#34AF63"
+          },
+          "$description": "Текст зелёного акцента без смысловой нагрузки. Пара: bg/accent/green/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:426:46087",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:cc3ec92623d89e5623ffecf17144afa5cb1e42d7/-1:-1",
+              "targetVariableName": "color/green-dark/120",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "purple": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.7607843279838562,
+              0.6196078658103943,
+              0.929411768913269
+            ],
+            "alpha": 1,
+            "hex": "#C29EED"
+          },
+          "$description": "Текст фиолетового акцента без смысловой нагрузки. Пара: bg/accent/purple/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2221:57763",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ad9be1976a34476fc02ad1b474c3ef1e25791ff9/-1:-1",
+              "targetVariableName": "color/purple-dark/120",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      }
+    },
+    "icon": {
+      "default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6235294342041016,
+            0.6431372761726379,
+            0.6627451181411743
+          ],
+          "alpha": 1,
+          "hex": "#9FA4A9"
+        },
+        "$description": "Цвет иконок по умолчанию",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:60:1126",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:c922583f49f049c9e13d420016a32552635e0d58/-1:-1",
+            "targetVariableName": "color/gray-dark/100",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7803921699523926,
+            0.7960784435272217,
+            0.8117647171020508
+          ],
+          "alpha": 1,
+          "hex": "#C7CBCF"
+        },
+        "$description": "Hover для icon/default",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:60:1127",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e54a98cc45bf1d8fd1763f36ab6d9f4d01b22a75/-1:-1",
+            "targetVariableName": "color/gray-dark/120",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "active": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8588235378265381,
+            0.8745098114013672,
+            0.886274516582489
+          ],
+          "alpha": 1,
+          "hex": "#DBDFE2"
+        },
+        "$description": "Active для icon/default",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:60:1128",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:868eb9b58d41764458139cc053c7eaa0b4b575bf/-1:-1",
+            "targetVariableName": "color/gray-dark/130",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "inverse": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1025352030992508,
+            0.1281690150499344,
+            0.15746478736400604
+          ],
+          "alpha": 1,
+          "hex": "#1A2128"
+        },
+        "$description": "Иконка на контрастных заливках. В тёмной теме инвертируется",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:91:15191",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:3f6943a0e6a7736006f363188afbef77b8937d33/-1:-1",
+            "targetVariableName": "color/gray-dark/20",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "constant-white": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$description": "Всегда белая иконка, не меняется при смене темы",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2221:57788",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:91a21491f23d53998a3bef7725f5f197b3e56d27/-1:-1",
+            "targetVariableName": "color/white-100",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      },
+      "bold": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9215686321258545,
+              0.9333333373069763,
+              0.9450980424880981
+            ],
+            "alpha": 1,
+            "hex": "#EBEEF1"
+          },
+          "$description": "Иконка контрастнее icon/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2005:47360",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:8ba6ad49de8cfa896e7cf15f6d637cac8dfef338/-1:-1",
+              "targetVariableName": "color/gray-dark/150",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      },
+      "brand": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.5137255191802979,
+              0.6980392336845398,
+              0.9803921580314636
+            ],
+            "alpha": 1,
+            "hex": "#83B2FA"
+          },
+          "$description": "Иконка бренд-цвета",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2005:47361",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:44d008715802da71b4cbf0399b64fecd94211490/-1:-1",
+              "targetVariableName": "color/blue-dark/120",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6745098233222961,
+              0.800000011920929,
+              0.9921568632125854
+            ],
+            "alpha": 1,
+            "hex": "#ACCCFD"
+          },
+          "$description": "Hover для icon/brand/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2005:47362",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:64684ea3c04ec2966e6f590b03a4346030d5ee79/-1:-1",
+              "targetVariableName": "color/blue-dark/130",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8117647171020508,
+              0.8745098114013672,
+              0.9764705896377563
+            ],
+            "alpha": 1,
+            "hex": "#CFDFF9"
+          },
+          "$description": "Active для icon/brand/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2005:47363",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:6431d18a96b4b504c1615ae9b62d425e07999956/-1:-1",
+              "targetVariableName": "color/blue-dark/140",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      },
+      "danger": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8627451062202454,
+              0.24313725531101227,
+              0.25882354378700256
+            ],
+            "alpha": 1,
+            "hex": "#DC3E42"
+          },
+          "$description": "Иконка состояния danger/error",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:426:46088",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5ec45480f6512698cb76f926d45d52669c4e83dc/-1:-1",
+              "targetVariableName": "color/red-dark/100",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9215686321258545,
+              0.3176470696926117,
+              0.3294117748737335
+            ],
+            "alpha": 1,
+            "hex": "#EB5154"
+          },
+          "$description": "Hover для icon/danger/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:427:46085",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:ab31590566ba280e92a54f066f471c6b3a3cc350/-1:-1",
+              "targetVariableName": "color/red-dark/110",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9529411792755127,
+              0.572549045085907,
+              0.5607843399047852
+            ],
+            "alpha": 1,
+            "hex": "#F3928F"
+          },
+          "$description": "Active для icon/danger/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:427:46086",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5ef5586c5b4e49c21c27581fd043c9b4e4bfe0cb/-1:-1",
+              "targetVariableName": "color/red-dark/120",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      },
+      "warning": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              0.772549033164978,
+              0.239215686917305
+            ],
+            "alpha": 1,
+            "hex": "#FFC53D"
+          },
+          "$description": "Иконка состояния warning",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:426:46089",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e4372739f5e7e5412c486fbdc3faca6b2ca7f853/-1:-1",
+              "targetVariableName": "color/yellow-dark/110",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              0.8392156958580017,
+              0.43921568989753723
+            ],
+            "alpha": 1,
+            "hex": "#FFD670"
+          },
+          "$description": "Hover для icon/warning/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:427:46087",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:d1976e53e25c60847332bdba00086aedf5821549/-1:-1",
+              "targetVariableName": "color/yellow-dark/120",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              0.8980392217636108,
+              0.5803921818733215
+            ],
+            "alpha": 1,
+            "hex": "#FFE594"
+          },
+          "$description": "Active для icon/warning/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:427:46088",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:acbd20bb4dac4a4f34b76d34430adf7ed09ed5c3/-1:-1",
+              "targetVariableName": "color/yellow-dark/130",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      },
+      "success": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.14509804546833038,
+              0.5882353186607361,
+              0.32156863808631897
+            ],
+            "alpha": 1,
+            "hex": "#259652"
+          },
+          "$description": "Иконка состояния success",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:426:46090",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:3ff2e2e2dd14b7dc0f6c3ba188b621c1706d5508/-1:-1",
+              "targetVariableName": "color/green-dark/100",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.20392157137393951,
+              0.686274528503418,
+              0.38823530077934265
+            ],
+            "alpha": 1,
+            "hex": "#34AF63"
+          },
+          "$description": "Hover для icon/success/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:427:46089",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:cc3ec92623d89e5623ffecf17144afa5cb1e42d7/-1:-1",
+              "targetVariableName": "color/green-dark/120",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.501960813999176,
+              0.8705882430076599,
+              0.6078431606292725
+            ],
+            "alpha": 1,
+            "hex": "#80DE9B"
+          },
+          "$description": "Active для icon/success/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:427:46090",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:1ca0a80a102dd2d69fad076a9b40c211b1559058/-1:-1",
+              "targetVariableName": "color/green-dark/130",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      },
+      "info": {
+        "default": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1921568661928177,
+              0.5058823823928833,
+              0.95686274766922
+            ],
+            "alpha": 1,
+            "hex": "#3181F4"
+          },
+          "$description": "Иконка информационного состояния",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2122:32457",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:b77c075ec43b983a30ba0f27efa0818d960704d3/-1:-1",
+              "targetVariableName": "color/blue-dark/100",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "hover": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.27450981736183167,
+              0.5568627715110779,
+              0.9764705896377563
+            ],
+            "alpha": 1,
+            "hex": "#468EF9"
+          },
+          "$description": "Hover для icon/info/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2122:32463",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e4e0aa3bd5ce28ccb33ba0fcf67f753518a0695a/-1:-1",
+              "targetVariableName": "color/blue-dark/110",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "active": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.5137255191802979,
+              0.6980392336845398,
+              0.9803921580314636
+            ],
+            "alpha": 1,
+            "hex": "#83B2FA"
+          },
+          "$description": "Active для icon/info/default",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2122:32464",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:44d008715802da71b4cbf0399b64fecd94211490/-1:-1",
+              "targetVariableName": "color/blue-dark/120",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      },
+      "accent": {
+        "blue": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.5137255191802979,
+              0.6980392336845398,
+              0.9803921580314636
+            ],
+            "alpha": 1,
+            "hex": "#83B2FA"
+          },
+          "$description": "Иконка синего акцента без смысловой нагрузки",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1133",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:44d008715802da71b4cbf0399b64fecd94211490/-1:-1",
+              "targetVariableName": "color/blue-dark/120",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "red": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8627451062202454,
+              0.24313725531101227,
+              0.25882354378700256
+            ],
+            "alpha": 1,
+            "hex": "#DC3E42"
+          },
+          "$description": "Иконка красного акцента без смысловой нагрузки",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1136",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:5ec45480f6512698cb76f926d45d52669c4e83dc/-1:-1",
+              "targetVariableName": "color/red-dark/100",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "yellow": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1,
+              0.772549033164978,
+              0.239215686917305
+            ],
+            "alpha": 1,
+            "hex": "#FFC53D"
+          },
+          "$description": "Иконка жёлтого акцента без смысловой нагрузки",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1142",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:e4372739f5e7e5412c486fbdc3faca6b2ca7f853/-1:-1",
+              "targetVariableName": "color/yellow-dark/110",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "green": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.14509804546833038,
+              0.5882353186607361,
+              0.32156863808631897
+            ],
+            "alpha": 1,
+            "hex": "#259652"
+          },
+          "$description": "Иконка зелёного акцента без смысловой нагрузки",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:60:1139",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:3ff2e2e2dd14b7dc0f6c3ba188b621c1706d5508/-1:-1",
+              "targetVariableName": "color/green-dark/100",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        },
+        "purple": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.6431372761726379,
+              0.3764705955982208,
+              0.8823529481887817
+            ],
+            "alpha": 1,
+            "hex": "#A460E1"
+          },
+          "$description": "Иконка фиолетового акцента без смысловой нагрузки",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2221:57831",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ],
+            "com.figma.aliasData": {
+              "targetVariableId": "VariableID:bf15e0f995e6bf648393f80eef72af47f7354546/-1:-1",
+              "targetVariableName": "color/purple-dark/100",
+              "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+              "targetVariableSetName": "primitive"
+            }
+          }
+        }
+      }
+    },
+    "overlay": {
+      "default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.10196078568696976,
+            0.10980392247438431,
+            0.11372549086809158
+          ],
+          "alpha": 0.8700000047683716,
+          "hex": "#1A1C1D"
+        },
+        "$description": "Экранное перекрытие под модальными диалоговыми окнами",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:398:46124",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.composedColor": {
+            "colorArg": {
+              "type": "alias",
+              "alias": {
+                "targetVariableId": "VariableID:1684b1e000e10d042a014fcca4f36e4ad0df1471/-1:-1",
+                "targetVariableName": "color/gray-alpha/150",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            },
+            "opacityArg": {
+              "type": "number",
+              "value": 87
+            }
+          }
+        }
+      },
+      "bold": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.10196078568696976,
+            0.10980392247438431,
+            0.11372549086809158
+          ],
+          "alpha": 0.8999999761581421,
+          "hex": "#1A1C1D"
+        },
+        "$description": "Экранное перекрытие с более сильным приглушением фона. Применяется в lightbox",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7107:15945",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.composedColor": {
+            "colorArg": {
+              "type": "alias",
+              "alias": {
+                "targetVariableId": "VariableID:43a70979371a30faf956efee2831e640bda09f97/-1:-1",
+                "targetVariableName": "color/gray/150",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            },
+            "opacityArg": {
+              "type": "number",
+              "value": 90
+            }
+          }
+        }
+      }
+    },
+    "hover": {
+      "default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8784313797950745,
+            0.9019607901573181,
+            0.9686274528503418
+          ],
+          "alpha": 0.11764705926179886,
+          "hex": "#E0E6F7"
+        },
+        "$description": "Hover по умолчанию для компонентов без собственной шкалы состояний",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:398:46136",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:e9a07cae4675b355161bce5944345bea95a96b6c/-1:-1",
+            "targetVariableName": "color/gray-dark-alpha/50",
+            "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+            "targetVariableSetName": "primitive"
+          }
+        }
+      }
+    },
+    "shadow": {
+      "default": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.21960784494876862,
+            0.23137255012989044,
+            0.24705882370471954
+          ],
+          "alpha": 0.10000000149011612,
+          "hex": "#383B3F"
+        },
+        "$description": "Цвет для эффекта тени",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2139:48301",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.composedColor": {
+            "colorArg": {
+              "type": "alias",
+              "alias": {
+                "targetVariableId": "VariableID:52f907bacdc9a9b88092231d0d16b0e5c4353693/-1:-1",
+                "targetVariableName": "color/gray/140",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            },
+            "opacityArg": {
+              "type": "number",
+              "value": 10
+            }
+          }
+        }
+      }
+    },
+    "gradient": {
+      "soft": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.10196078568696976,
+            0.10980392247438431,
+            0.11372549086809158
+          ],
+          "alpha": 0.12999999523162842,
+          "hex": "#1A1C1D"
+        },
+        "$description": "Цвет для градиента со слабым затемнением. Применяется в lightbox",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7086:140712",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.composedColor": {
+            "colorArg": {
+              "type": "alias",
+              "alias": {
+                "targetVariableId": "VariableID:43a70979371a30faf956efee2831e640bda09f97/-1:-1",
+                "targetVariableName": "color/gray/150",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            },
+            "opacityArg": {
+              "type": "number",
+              "value": 13
+            }
+          }
+        }
+      },
+      "bold": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.10196078568696976,
+            0.10980392247438431,
+            0.11372549086809158
+          ],
+          "alpha": 0.44999998807907104,
+          "hex": "#1A1C1D"
+        },
+        "$description": "Цвет для градиента с сильным затемнением. Применяется в lightbox",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:7107:15700",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.composedColor": {
+            "colorArg": {
+              "type": "alias",
+              "alias": {
+                "targetVariableId": "VariableID:43a70979371a30faf956efee2831e640bda09f97/-1:-1",
+                "targetVariableName": "color/gray/150",
+                "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
+                "targetVariableSetName": "primitive"
+              }
+            },
+            "opacityArg": {
+              "type": "number",
+              "value": 45
+            }
+          }
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "dark"
+  }
+}
