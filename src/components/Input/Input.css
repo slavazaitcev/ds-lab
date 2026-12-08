@@ -2,7 +2,7 @@
  * Input по макету Figma node-id=4421:102610 (только size=medium).
  * Состояния hover, focus-within, error, disabled.
  * Hover-бордер: --color-border-bolder. TODO(token): станет color.border.input.hover когда появится в Figma.
- * Placeholder: --color-text-soft. TODO(token): нет токена color.text.placeholder.
+ * Placeholder: color.text.softer в покое, color.text.softest при active/focus.
  */
 
 .ds-input {
@@ -65,9 +65,12 @@
   padding: 0;
 }
 
-/* TODO(token): нет токена color.text.placeholder */
 .ds-input__control::placeholder {
-  color: var(--color-text-soft);
+  color: var(--color-text-softer);
+}
+
+.ds-input__control:focus::placeholder {
+  color: var(--color-text-softest);
 }
 
 /* ── Иконки ─────────────────────────────────────────────── */
@@ -107,7 +110,14 @@
 
 /* Ошибка */
 .ds-input--error .ds-input__field {
+  background: var(--color-bg-danger-default);
   border-color: var(--color-border-danger-default);
+}
+
+/* В active/focus статус сохраняется в feedback, поле возвращается к общей палитре. */
+.ds-input--error .ds-input__field:focus-within {
+  background: var(--color-bg-input-default);
+  border-color: var(--color-border-brand-default);
 }
 
 /* Disabled */

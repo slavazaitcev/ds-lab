@@ -41,7 +41,7 @@ export interface IconProps {
   /**
    * Токен color.icon.*. Цвет задаётся явно и не наследуется от текста.
    * 'component' — только внутри компонентов ДС: цвет ставит CSS компонента через
-   * --ds-icon-color (обычно color.icon.*; Tab selected — color.text.brand.default из Figma).
+   * --ds-icon-color (обычно color.icon.*; исключения Tab и Button — color.text.* из Figma).
    */
   color: IconColor | 'component';
   /** Подпись для скринридера. Без неё иконка декоративная и скрыта от него. */

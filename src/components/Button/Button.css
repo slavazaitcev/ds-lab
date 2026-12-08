@@ -75,7 +75,7 @@
   --btn-bg-hover: var(--color-bg-brand-hover);
   --btn-bg-active: var(--color-bg-brand-active);
   --btn-fg: var(--color-text-constant-white);
-  --btn-icon: var(--color-icon-constant-white);
+  --btn-icon: var(--color-icon-inverse);
   --btn-bg-disabled: var(--color-bg-neutral-bolder-default);
   --btn-fg-disabled: var(--color-text-constant-white);
   --btn-icon-disabled: var(--color-icon-constant-white);
@@ -90,8 +90,8 @@
   --btn-bg: var(--color-bg-warning-bold-default);
   --btn-bg-hover: var(--color-bg-warning-bold-hover);
   --btn-bg-active: var(--color-bg-warning-bold-active);
-  --btn-fg: var(--color-text-warning-default);
-  /* В Figma иконка здесь белая (icon/constant-white) при тёмном тексте, оставляем как в макете */
+  --btn-fg: var(--color-text-warning-constant-default);
+  /* В Figma иконка inverse при тёмном тексте warning.constant. */
   --btn-ring: var(--color-border-warning-soft);
 }
 .ds-button--primary.ds-button--success {
@@ -102,12 +102,12 @@
 }
 
 .ds-button--secondary {
-  --btn-bg: var(--color-bg-brand-softer-default);
-  --btn-bg-hover: var(--color-bg-brand-softer-hover);
-  --btn-bg-active: var(--color-bg-brand-softer-active);
-  /* TODO(token): в Figma текст в покое #1770e2 без переменной, взяли text.brand.default как в hover/pressed */
+  --btn-bg: var(--color-bg-brand-soft-default);
+  --btn-bg-hover: var(--color-bg-brand-soft-hover);
+  --btn-bg-active: var(--color-bg-brand-soft-active);
+  /* Текст и иконка — color.text.brand.default по актуальному набору Figma. */
   --btn-fg: var(--color-text-brand-default);
-  --btn-icon: var(--color-icon-brand-default);
+  --btn-icon: var(--color-text-brand-default);
   --btn-bg-disabled: var(--color-bg-neutral-bolder-default);
   --btn-fg-disabled: var(--color-text-constant-white);
   --btn-icon-disabled: var(--color-icon-constant-white);
@@ -117,7 +117,7 @@
   --btn-bg-hover: var(--color-bg-brand-softer-hover);
   --btn-bg-active: var(--color-bg-brand-softer-active);
   --btn-fg: var(--color-text-brand-default);
-  --btn-icon: var(--color-icon-brand-default);
+  --btn-icon: var(--color-icon-accent-blue);
   --btn-border: var(--color-border-brand-default);
   --btn-border-disabled: var(--color-border-bolder);
 }
@@ -147,11 +147,11 @@
 }
 
 .ds-button--light {
-  --btn-bg-hover: var(--color-bg-brand-softer-hover);
-  --btn-bg-active: var(--color-bg-brand-softer-active);
-  /* TODO(token): в Figma текст в покое #1770e2 без переменной, взяли text.brand.default как в hover/pressed */
+  --btn-bg-hover: var(--color-bg-brand-soft-hover);
+  --btn-bg-active: var(--color-bg-brand-soft-active);
+  /* Текст и иконка — color.text.brand.default по актуальному набору Figma. */
   --btn-fg: var(--color-text-brand-default);
-  --btn-icon: var(--color-icon-brand-default);
+  --btn-icon: var(--color-text-brand-default);
 }
 
 /* text: без фона и отступов, высота по строке */
@@ -161,35 +161,35 @@
   --btn-fg: var(--color-text-brand-default);
   --btn-fg-hover: var(--color-text-brand-hover);
   --btn-fg-active: var(--color-text-brand-active);
-  --btn-icon: var(--color-icon-brand-default);
-  --btn-icon-hover: var(--color-icon-brand-hover);
-  --btn-icon-active: var(--color-icon-brand-active);
+  --btn-icon: var(--color-text-brand-default);
+  --btn-icon-hover: var(--color-text-brand-hover);
+  --btn-icon-active: var(--color-text-brand-active);
 }
 .ds-button--text.ds-button--danger {
   --btn-fg: var(--color-text-danger-default);
   --btn-fg-hover: var(--color-text-danger-hover);
   --btn-fg-active: var(--color-text-danger-active);
-  --btn-icon: var(--color-icon-danger-default);
-  --btn-icon-hover: var(--color-icon-danger-hover);
-  --btn-icon-active: var(--color-icon-danger-active);
+  --btn-icon: var(--color-text-danger-default);
+  --btn-icon-hover: var(--color-text-danger-hover);
+  --btn-icon-active: var(--color-text-danger-active);
   --btn-ring: var(--color-border-danger-soft);
 }
 .ds-button--text.ds-button--warning {
   --btn-fg: var(--color-text-warning-default);
   --btn-fg-hover: var(--color-text-warning-hover);
   --btn-fg-active: var(--color-text-warning-active);
-  --btn-icon: var(--color-icon-warning-default);
-  --btn-icon-hover: var(--color-icon-warning-hover);
-  --btn-icon-active: var(--color-icon-warning-active);
+  --btn-icon: var(--color-text-warning-default);
+  --btn-icon-hover: var(--color-text-warning-hover);
+  --btn-icon-active: var(--color-text-warning-active);
   --btn-ring: var(--color-border-warning-soft);
 }
 .ds-button--text.ds-button--success {
   --btn-fg: var(--color-text-success-default);
   --btn-fg-hover: var(--color-text-success-hover);
   --btn-fg-active: var(--color-text-success-active);
-  --btn-icon: var(--color-icon-success-default);
-  --btn-icon-hover: var(--color-icon-success-hover);
-  --btn-icon-active: var(--color-icon-success-active);
+  --btn-icon: var(--color-text-success-default);
+  --btn-icon-hover: var(--color-text-success-hover);
+  --btn-icon-active: var(--color-text-success-active);
   --btn-ring: var(--color-border-success-soft);
 }
 
