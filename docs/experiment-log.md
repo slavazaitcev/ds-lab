@@ -71,3 +71,11 @@
 **Что получилось:** `npm run typecheck` и `npm run build-storybook` прошли. Существующий API Input сохранён.
 
 **Отдельная задача:** в актуальном наборе есть `type=alternative`, отсутствующий в коде и прежней спецификации; для него уже есть `color.bg.input.alternative` и `color.border.input.alternative` в light/dark.
+
+### Опыт 7: Input type=alternative, 2026-12-08
+
+**Что делали:** сверили состояния `alternative` в Figma и добавили вариант в Input и stories.
+
+**Что получилось:** в покое и disabled используются `bg.input.alternative` и `border.input.alternative`; при фокусе остаётся альтернативный фон, рамка становится `border.brand.default`. При ошибке до фокуса применяются статусные фон и рамка.
+
+**Ограничение:** hover у `alternative` не нарисован в Figma; для него не вводили отдельную привязку. Размеры `s` и `l` остаются прежними предположениями.

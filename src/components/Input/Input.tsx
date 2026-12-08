@@ -6,8 +6,9 @@ import { Icon, type TablerIcon } from '../../icons/Icon';
 import './Input.css';
 
 export type InputSize = 's' | 'm' | 'l';
+export type InputType = 'default' | 'alternative';
 
-export interface InputProps extends Omit<InputHTMLAttributes<HTMLInputElement>, 'size'> {
+export interface InputProps extends Omit<InputHTMLAttributes<HTMLInputElement>, 'size' | 'type'> {
   label?: string;
   labelRequired?: boolean;
   labelTooltip?: string;
@@ -19,6 +20,10 @@ export interface InputProps extends Omit<InputHTMLAttributes<HTMLInputElement>, 
   /** true — только красная рамка; string — рамка + текст ошибки */
   error?: boolean | string;
   size?: InputSize;
+  /** Вариант оформления из Figma. */
+  type?: InputType;
+  /** Нативный тип HTML-поля: email, password и другие. */
+  inputType?: InputHTMLAttributes<HTMLInputElement>['type'];
   leftIcon?: TablerIcon;
   /** Иконка справа. Без onRightIconClick — декоративная; с ним — кликабельная кнопка */
   rightIcon?: TablerIcon;
@@ -37,6 +42,8 @@ export function Input({
   helperText,
   error,
   size = 'm',
+  type = 'default',
+  inputType = 'text',
   leftIcon,
   rightIcon,
   onRightIconClick,
@@ -60,6 +67,7 @@ export function Input({
       className={[
         'ds-input',
         `ds-input--${size}`,
+        `ds-input--${type}`,
         hasError && 'ds-input--error',
         disabled && 'ds-input--disabled',
         className,
@@ -94,6 +102,7 @@ export function Input({
 
         <input
           {...inputProps}
+          type={inputType}
           id={id}
           className="ds-input__control"
           disabled={disabled}

@@ -14,6 +14,7 @@ const meta = {
   },
   argTypes: {
     size: { control: 'radio', options: ['s', 'm', 'l'] },
+    type: { control: 'radio', options: ['default', 'alternative'] },
     error: { control: 'text' },
   },
 } satisfies Meta<typeof Input>;
@@ -22,6 +23,29 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Playground: Story = {};
+
+/** Варианты из Figma: покой, фокус, ошибка и disabled в обеих темах. */
+export const Types: Story = {
+  render: (args) => (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
+      {(['light', 'dark'] as const).map((theme) => (
+        <div key={theme} data-theme={theme} style={{ background: 'var(--color-bg-surface-canvas)', padding: '24px' }}>
+          <strong style={{ color: 'var(--color-text-default)' }}>{theme}</strong>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '24px' }}>
+            {(['default', 'alternative'] as const).map((type) => (
+              <div key={type} style={{ width: '253px' }}>
+                <Input {...args} type={type} label={type} defaultValue="Значение" />
+                <Input {...args} type={type} label="Focus (Tab)" placeholder="Нажмите Tab" />
+                <Input {...args} type={type} label="Ошибка" error="Ошибка ввода" defaultValue="Значение" />
+                <Input {...args} type={type} label="Disabled" disabled defaultValue="Значение" />
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  ),
+};
 
 /** Все размеры */
 export const Sizes: Story = {
