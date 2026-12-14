@@ -76,6 +76,20 @@
 
 **Что делали:** сверили состояния `alternative` в Figma и добавили вариант в Input и stories.
 
-**Что получилось:** в покое и disabled используются `bg.input.alternative` и `border.input.alternative`; при фокусе остаётся альтернативный фон, рамка становится `border.brand.default`. При ошибке до фокуса применяются статусные фон и рамка.
+**Что получилось:** в покое используются `bg.input.alternative` и обводка alternative; при фокусе остаётся альтернативный фон, рамка становится `border.brand.default`. В disabled фон `bg.neutral.bold.default`. При ошибке до фокуса применяются статусные фон и рамка.
 
 **Ограничение:** hover у `alternative` не нарисован в Figma; для него не вводили отдельную привязку. Размеры `s` и `l` остаются прежними предположениями.
+
+**Повторная сверка:** в живой Figma `border.input.alternative` у обычного и disabled поля равен gray/60 (`#D2D5DA`), тогда как архивный экспорт light и `color-inventory.md` связывают его с white/100. В disabled alternative фон — `color.bg.neutral.bold.default`, в обычном состоянии — `color.bg.input.alternative`.
+
+**Исправление рабочего токена:** по запросу Славы `tokens/light.tokens.json` вручную приведён к живой Figma (`gray/60`), CSS Input снова использует `color.border.input.alternative`. Архивный экспорт Figma не менялся; следующий экспорт нужно сверить, чтобы он не вернул белый цвет.
+
+**Уточнение hover:** у Input в наборе Figma нет отдельного состояния hover. Убрана прежняя подмена обводки `color.border.bolder` у `type=default`; без фокуса рамка остаётся `color.border.input.default`.
+
+## 2026-12-14 — уточнение серой ступени и описаний поверхностей
+
+**Решение автора в Figma:** `color.border.input.default` и `alternative` используют `color.gray.70`. Для `color.bg.surface.container` уточнена роль группирующих контейнеров (карточки, таблицы, контейнеры с кнопками); для `color.bg.surface.overlay` — роль поверхностей поверх интерфейса (popover, dropdown, tooltip).
+
+**Причина изменения цвета:** `color.gray.20` изменён с `#F4F5F6` на `#F0F1F2`, чтобы белые карточки яснее выделялись на фоне страницы. Тот же цвет применяется к фону Input; ожидается более заметное отличие disabled-состояния. Решение о серой обводке всех карточек пока не принято.
+
+**Экспорт получен:** `color.gray-alpha.20` теперь `#1A2939` с непрозрачностью 6,5502%. В светлой теме обновлены также связанные значения `bg.surface.canvas`, `bg.surface.sunken`, `bg.input.default` и обе рамки Input (`gray/70`). Описания поверхностей обновлены в обеих темах. Рабочие JSON скопированы из экспорта, CSS и TS пересобраны.

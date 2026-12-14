@@ -26,9 +26,9 @@ owner_role: ведущий дизайнер
 | `color.bg.constant-white` | `color.white-100` | `color.white-100` | Всегда белый фон, не меняется при смене темы |
 | `color.bg.constant-black` | `color.gray.150` | `color.gray.150` | Всегда тёмный фон, не меняется при смене темы |
 | `color.bg.surface.canvas` | `color.gray.20` | `color.gray-dark.10` | Основной фон интерфейса |
-| `color.bg.surface.overlay` | `color.white-100` | `color.gray-dark.30` | Фон поверхностей, расположенных поверх интерфейса |
+| `color.bg.surface.overlay` | `color.white-100` | `color.gray-dark.30` | Фон поверхностей, расположенных поверх интерфейса. Например, popover, дропдаун, тултип |
 | `color.bg.surface.sunken` | `color.gray.20` | `color.gray-dark.10` | Вспомогательный фон для группировки содержимого. Чаще используется внутри container |
-| `color.bg.surface.container.default` | `color.white-100` | `color.gray-dark.20` | Основной фон контейнеров, которые группируют содержимое |
+| `color.bg.surface.container.default` | `color.white-100` | `color.gray-dark.20` | Основной фон контейнеров, которые группируют содержимое. Например, card, фон таблиц, контейнеры с кнопками и пр. содержимое |
 | `color.bg.surface.container.hover` | `color.gray-alpha.30` | `color.gray-dark-alpha.50` | Hover для bg/surface/container/default |
 | `color.bg.surface.container.active` | `color.gray-alpha.40` | `color.gray-dark-alpha.60` | Active для bg/surface/container/default |
 | `color.bg.input.default` | `color.gray.20` | `color.gray-dark.40` | Фон полей ввода (input, select, textarea) |
@@ -123,8 +123,8 @@ owner_role: ведущий дизайнер
 | `color.border.inverse` | `color.white-100` | `color.gray-dark.150` | Обводка на контрастных заливках. В тёмной теме инвертируется |
 | `color.border.constant-white` | `color.white-100` | `color.white-100` | Всегда белая обводка, не меняется при смене темы |
 | `color.border.transparent` | `color.opacity-0` | `color.opacity-0` | Прозрачная обводка для элементов, у которых обводка появляется в состояниях hover и active |
-| `color.border.input.default` | `color.gray.60` | `color.gray-dark.70` | Обводка полей ввода (input, select, textarea) |
-| `color.border.input.alternative` | `color.white-100` | `color.gray-dark.70` | Альтернативная обводка полей ввода (input, select, textarea) |
+| `color.border.input.default` | `color.gray.70` | `color.gray-dark.70` | Обводка полей ввода (input, select, textarea) |
+| `color.border.input.alternative` | `color.gray.70` | `color.gray-dark.70` | Альтернативная обводка полей ввода (input, select, textarea) |
 | `color.border.brand.softer` | `color.blue.50` | `color.blue-dark.50` | Самая слабая обводка бренда. Дополняет bg/brand/soft и bg/brand/softer |
 | `color.border.brand.soft` | `color.blue.70` | `color.blue-dark.70` | Приглушённая обводка бренда |
 | `color.border.brand.default` | `color.blue.100` | `color.blue-dark.100` | Самая контрастная обводка бренда |

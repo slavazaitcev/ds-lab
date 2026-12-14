@@ -85,12 +85,12 @@
           "$value": {
             "colorSpace": "srgb",
             "components": [
-              0.95686274766922,
-              0.9607843160629272,
-              0.9647058844566345
+              0.9411764740943909,
+              0.9450980424880981,
+              0.9490196108818054
             ],
             "alpha": 1,
-            "hex": "#F4F5F6"
+            "hex": "#F0F1F2"
           },
           "$description": "Основной фон интерфейса",
           "$extensions": {
@@ -118,7 +118,7 @@
             "alpha": 1,
             "hex": "#FFFFFF"
           },
-          "$description": "Фон поверхностей, расположенных поверх интерфейса",
+          "$description": "Фон поверхностей, расположенных поверх интерфейса. Например, popover, дропдаун, тултип",
           "$extensions": {
             "com.figma.variableId": "VariableID:2387:60941",
             "com.figma.scopes": [
@@ -137,12 +137,12 @@
           "$value": {
             "colorSpace": "srgb",
             "components": [
-              0.95686274766922,
-              0.9607843160629272,
-              0.9647058844566345
+              0.9411764740943909,
+              0.9450980424880981,
+              0.9490196108818054
             ],
             "alpha": 1,
-            "hex": "#F4F5F6"
+            "hex": "#F0F1F2"
           },
           "$description": "Вспомогательный фон для группировки содержимого. Чаще используется внутри container",
           "$extensions": {
@@ -171,7 +171,7 @@
               "alpha": 1,
               "hex": "#FFFFFF"
             },
-            "$description": "Основной фон контейнеров, которые группируют содержимое",
+            "$description": "Основной фон контейнеров, которые группируют содержимое. Например, card, фон таблиц, контейнеры с кнопками и пр. содержимое",
             "$extensions": {
               "com.figma.variableId": "VariableID:398:46137",
               "com.figma.scopes": [
@@ -245,12 +245,12 @@
           "$value": {
             "colorSpace": "srgb",
             "components": [
-              0.95686274766922,
-              0.9607843160629272,
-              0.9647058844566345
+              0.9411764740943909,
+              0.9450980424880981,
+              0.9490196108818054
             ],
             "alpha": 1,
-            "hex": "#F4F5F6"
+            "hex": "#F0F1F2"
           },
           "$description": "Фон полей ввода (input, select, textarea)",
           "$extensions": {
@@ -2565,12 +2565,12 @@
           "$value": {
             "colorSpace": "srgb",
             "components": [
-              0.8235294222831726,
-              0.8352941274642944,
-              0.8549019694328308
+              0.7647058963775635,
+              0.7803921699523926,
+              0.800000011920929
             ],
             "alpha": 1,
-            "hex": "#D2D5DA"
+            "hex": "#C3C7CC"
           },
           "$description": "Обводка полей ввода (input, select, textarea)",
           "$extensions": {
@@ -2579,8 +2579,8 @@
               "ALL_SCOPES"
             ],
             "com.figma.aliasData": {
-              "targetVariableId": "VariableID:a59f5fe0630a9dc02902b85dfe1d532ca16196ab/-1:-1",
-              "targetVariableName": "color/gray/60",
+              "targetVariableId": "VariableID:f6c6d3822fa1144bdec03013a8ae7e75994f2548/-1:-1",
+              "targetVariableName": "color/gray/70",
               "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
               "targetVariableSetName": "primitive"
             }
@@ -2591,12 +2591,12 @@
           "$value": {
             "colorSpace": "srgb",
             "components": [
-              1,
-              1,
-              1
+              0.7647058963775635,
+              0.7803921699523926,
+              0.800000011920929
             ],
             "alpha": 1,
-            "hex": "#FFFFFF"
+            "hex": "#C3C7CC"
           },
           "$description": "Альтернативная обводка полей ввода (input, select, textarea)",
           "$extensions": {
@@ -2605,8 +2605,8 @@
               "ALL_SCOPES"
             ],
             "com.figma.aliasData": {
-              "targetVariableId": "VariableID:91a21491f23d53998a3bef7725f5f197b3e56d27/-1:-1",
-              "targetVariableName": "color/white-100",
+              "targetVariableId": "VariableID:f6c6d3822fa1144bdec03013a8ae7e75994f2548/-1:-1",
+              "targetVariableName": "color/gray/70",
               "targetVariableSetId": "VariableCollectionId:ced0709885d02a54fd21bbe655e56b9d12fa70b0/-1:-1",
               "targetVariableSetName": "primitive"
             }

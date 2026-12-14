@@ -6,7 +6,7 @@
   --primitive-opacity-50: rgb(255 255 255 / 0.5);
   --primitive-opacity-0: rgb(255 255 255 / 0);
   --primitive-gray-10: #FDFDFE;
-  --primitive-gray-20: #F4F5F6;
+  --primitive-gray-20: #F0F1F2;
   --primitive-gray-30: #ECEEF0;
   --primitive-gray-40: #E4E6E9;
   --primitive-gray-50: #DBDEE1;
@@ -21,7 +21,7 @@
   --primitive-gray-140: #383B3F;
   --primitive-gray-150: #1A1C1D;
   --primitive-gray-alpha-10: rgb(26 28 29 / 0.004);
-  --primitive-gray-alpha-20: rgb(26 47 68 / 0.047);
+  --primitive-gray-alpha-20: rgb(26 41 57 / 0.066);
   --primitive-gray-alpha-30: rgb(26 50 74 / 0.082);
   --primitive-gray-alpha-40: rgb(26 43 68 / 0.118);
   --primitive-gray-alpha-50: rgb(26 45 64 / 0.157);
@@ -468,8 +468,8 @@
   --color-border-inverse: var(--primitive-white-100);
   --color-border-constant-white: var(--primitive-white-100);
   --color-border-transparent: var(--primitive-opacity-0);
-  --color-border-input-default: var(--primitive-gray-60);
-  --color-border-input-alternative: var(--primitive-white-100);
+  --color-border-input-default: var(--primitive-gray-70);
+  --color-border-input-alternative: var(--primitive-gray-70);
   --color-border-brand-softer: var(--primitive-blue-50);
   --color-border-brand-soft: var(--primitive-blue-70);
   --color-border-brand-default: var(--primitive-blue-100);

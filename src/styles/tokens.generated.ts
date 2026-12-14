@@ -32,7 +32,7 @@ export const semanticColorTokens: TokenInfo[] = [
   {
     "name": "color.bg.surface.overlay",
     "cssVar": "--color-bg-surface-overlay",
-    "description": "Фон поверхностей, расположенных поверх интерфейса"
+    "description": "Фон поверхностей, расположенных поверх интерфейса. Например, popover, дропдаун, тултип"
   },
   {
     "name": "color.bg.surface.sunken",
@@ -42,7 +42,7 @@ export const semanticColorTokens: TokenInfo[] = [
   {
     "name": "color.bg.surface.container.default",
     "cssVar": "--color-bg-surface-container-default",
-    "description": "Основной фон контейнеров, которые группируют содержимое"
+    "description": "Основной фон контейнеров, которые группируют содержимое. Например, card, фон таблиц, контейнеры с кнопками и пр. содержимое"
   },
   {
     "name": "color.bg.surface.container.hover",
