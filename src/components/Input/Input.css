@@ -1,7 +1,6 @@
 /*
  * Input по макету Figma node-id=4421:102610 (только size=medium).
- * Состояния hover, focus-within, error, disabled.
- * Hover-бордер: --color-border-bolder. TODO(token): станет color.border.input.hover когда появится в Figma.
+ * Состояния focus-within, error, disabled. Отдельного hover в Figma нет.
  * Placeholder: color.text.softer в покое, color.text.softest при active/focus.
  */
 
@@ -39,12 +38,6 @@
   transition:
     border-color var(--duration-fast),
     box-shadow var(--duration-fast);
-}
-
-/* Hover: только когда не в фокусе и не disabled и не в состоянии ошибки */
-.ds-input--default:not(.ds-input--disabled):not(.ds-input--error) .ds-input__field:not(:focus-within):hover {
-  /* TODO(token): color.border.input.hover — сейчас color.border.bolder */
-  border-color: var(--color-border-bolder);
 }
 
 /* Active/focus: бордер становится brand при любом фокусе (клик мышью или таб) */
@@ -125,6 +118,11 @@
 .ds-input--error .ds-input__field:focus-within {
   background: var(--input-bg);
   border-color: var(--color-border-brand-default);
+}
+
+/* В Figma disabled alternative использует нейтральный фон и ту же альтернативную рамку. */
+.ds-input--alternative.ds-input--disabled:not(.ds-input--error) .ds-input__field {
+  background: var(--color-bg-neutral-bold-default);
 }
 
 /* Disabled */

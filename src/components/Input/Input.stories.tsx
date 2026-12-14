@@ -33,7 +33,16 @@ export const Types: Story = {
           <strong style={{ color: 'var(--color-text-default)' }}>{theme}</strong>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '24px' }}>
             {(['default', 'alternative'] as const).map((type) => (
-              <div key={type} style={{ width: '253px' }}>
+              <div
+                key={type}
+                style={{
+                  width: '253px',
+                  padding: '24px',
+                  background: type === 'default'
+                    ? 'var(--color-bg-surface-container-default)'
+                    : 'var(--color-bg-surface-canvas)',
+                }}
+              >
                 <Input {...args} type={type} label={type} defaultValue="Значение" />
                 <Input {...args} type={type} label="Focus (Tab)" placeholder="Нажмите Tab" />
                 <Input {...args} type={type} label="Ошибка" error="Ошибка ввода" defaultValue="Значение" />
